@@ -6,3 +6,5 @@ This puts pressure on WebGPU memory allocator and tracker. Prefer coalescing sma
 
 ### Don't: submit many times per frame.
 There is a visible CPU cost per submission, and resources are tracked per submission by the implementation. It is fine to have multiple command buffers per submission, but the number of `submit()` calls should be limited to a few per frame (e.g. 1-5).
+
+### Do: group resource bindings by their change frequency, starting from the lowest. For example, put per-frame resources into bind group 0, per-pass resources into bind group 1, and per-material resources in bind group 2.
