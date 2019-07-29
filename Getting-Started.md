@@ -5,8 +5,10 @@ Table of Contents:
   - [Setting up GLFW 3](#setting-up-glfw-3)
 - [Generating header](#generating-header)
 - [Generating static library](#generating-static-library)
-- [Building and running an example](#building-and-running-an-example)
-  - [MSBuild](#msbuild)
+- [Running an example](#running-an-example)
+  - [Triangle](#triangle)
+  - [Compute](#compute)
+  - [Remote](#remote)
 
 ## Prerequisites
 Before getting started with Wgpu, there are some necessary components that have to be installed and configured. 
@@ -75,8 +77,25 @@ make lib-remote
 
 The static libraries will be located in the `target` folder in the root of the project.
 
-## Building and running an example
-TODO
+## Running an example
+The examples are located under the [examples](examples) directory. We are using a Makefile for running the examples.
 
-### MSBuild
-TODO
+In the Makefile, the example commands are prefixed by `example-`.
+
+### Triangle
+To generate the Triangle example, use the following command:
+```bash
+make example-triangle
+```
+
+### Compute
+To generate the Compute example, use the following command:
+```bash
+make example-compute
+```
+
+### Remote
+To generate the Remote example, use the following command:
+```bash
+make example-remote
+```
