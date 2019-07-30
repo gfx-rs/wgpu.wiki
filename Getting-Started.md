@@ -78,7 +78,7 @@ make lib-remote
 The static libraries will be located in the `target` folder in the root of the project.
 
 ## Running an example
-The examples are located under the [examples](examples) directory. We are using a Makefile for running the examples.
+The examples are located under the [examples](https://github.com/gfx-rs/wgpu/wiki/examples) directory. We are using a Makefile for running the examples.
 
 In the Makefile, the example commands are prefixed by `example-`.
 
