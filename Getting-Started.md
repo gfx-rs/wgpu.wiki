@@ -79,17 +79,17 @@ In the Makefile, the example commands are prefixed by `example-`.
 ### Triangle
 To generate the Triangle example, use the following command:
 ```bash
-make example-triangle
+make run-example-triangle
 ```
 
 ### Compute
 To generate the Compute example, use the following command:
 ```bash
-make example-compute
+make run-example-compute
 ```
 
 ### Remote
 To generate the Remote example, use the following command:
 ```bash
-make example-remote
+make run-example-remote
 ```
