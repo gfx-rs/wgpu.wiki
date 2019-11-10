@@ -2,7 +2,6 @@ Table of Contents:
 - [Prerequisites](#prerequisites)
   - [Setting up the nightly toolchain](#setting-up-the-nightly-toolchain)
 - [Setup Windows](#setup-windows)
-  - [Setting up GLFW 3](#setting-up-glfw-3)
 - [Generating header](#generating-header)
 - [Generating static library](#generating-static-library)
 - [Running an example](#running-an-example)
@@ -33,11 +32,6 @@ rustup default nightly
 ```
 
 ## Setup Windows
-TODO
-
-### Setting up GLFW 3
-TODO
-
 ## Generating header
 The [wgpu](https://github.com/gfx-rs/wgpu/blob/master/ffi/wgpu.h) and [wgpu-remote](https://github.com/gfx-rs/wgpu/blob/master/ffi/wgpu-remote.h) headers are already included in the source code, but it'll be handy to know how to generate them yourself.
 
