@@ -1,7 +1,6 @@
 Table of Contents:
 - [Prerequisites](#prerequisites)
   - [Setting up the nightly toolchain](#setting-up-the-nightly-toolchain)
-- [Setup Windows](#setup-windows)
 - [Generating header](#generating-header)
 - [Generating static library](#generating-static-library)
 - [Running an example](#running-an-example)
@@ -31,19 +30,19 @@ For header generation, wgpu is using [cbindgen](https://github.com/eqrion/cbindg
 cargo install cbindgen
 ```
 
-cbindgen also requires the nightly toolchain to be available. Install the nightly toolchain by using the following command:
+cbindgen uses unstable features only available on the nightly toolchain. Install the nightly toolchain by using the following command:
 ```bash
 rustup toolchain install nightly
 ```
 
 In the Makefile, the header commands are prefixed by `ffi-`. [FFI](https://en.wikipedia.org/wiki/Foreign_function_interface) means "Foreign Function Interface", more information can be found in the link.
 
-To generate the Wgpu header, use the following command:
+To generate the wgpu header, use the following command:
 ```bash
 make ffi/wgpu.h
 ```
 
-To generate the Wgpu remote header, use the following command:
+To generate the wgpu remote header, use the following command:
 ```bash
 make ffi/wgpu-remote.h
 ```
