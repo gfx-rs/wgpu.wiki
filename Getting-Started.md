@@ -10,34 +10,30 @@ Table of Contents:
   - [Remote](#remote)
 
 ## Prerequisites
-Before getting started with Wgpu, there are some necessary components that have to be installed and configured. 
+Before getting started with wgpu, there are some necessary components that have to be installed and configured.
 
+To build wgpu:
 - [Rust compiler](https://www.rust-lang.org/)
-- C compiler
-  - [GCC](https://gcc.gnu.org/)
-  - [MSBuild](https://docs.microsoft.com/en-us/visualstudio/msbuild/msbuild?view=vs-2019)
+- (Windows only) Updated Windows SDK
+
+To build wgpu examples:
+- C compiler (e.g. [MSVC](https://visualstudio.microsoft.com/vs/features/cplusplus/), [Clang](https://clang.llvm.org/), or [GCC](https://gcc.gnu.org/)
 - [GLFW 3](https://www.glfw.org/)
+- (Windows only) [MSBuild](https://docs.microsoft.com/en-us/visualstudio/msbuild/msbuild?view=vs-2019)
 
-### Setting up the nightly toolchain
-Wgpu is using unstable features, which can only be accessed by using the nightly toolchain of Rust.
+To ensure the examples run correctly, it's also useful to ensure drivers for any installed graphics APIs (e.g. Vulkan, DirectX 12, etc.) are up-to-date.
 
-Install the nightly toolchain by using the following command:
-```bash
-rustup toolchain install nightly
-```
-
-Optionally, but useful is setting this toolchain as your default toolchain by using the following command:
-```bash
-rustup default nightly
-```
-
-## Setup Windows
 ## Generating header
 The [wgpu](https://github.com/gfx-rs/wgpu/blob/master/ffi/wgpu.h) and [wgpu-remote](https://github.com/gfx-rs/wgpu/blob/master/ffi/wgpu-remote.h) headers are already included in the source code, but it'll be handy to know how to generate them yourself.
 
-For header generation, Wgpu is using [Cbindgen](https://github.com/eqrion/cbindgen). This has to be installed by using the following command:
+For header generation, wgpu is using [cbindgen](https://github.com/eqrion/cbindgen). This can be installed by using the following command:
 ```bash
 cargo install cbindgen
+```
+
+cbindgen also requires the nightly toolchain to be available. Install the nightly toolchain by using the following command:
+```bash
+rustup toolchain install nightly
 ```
 
 In the Makefile, the header commands are prefixed by `ffi-`. [FFI](https://en.wikipedia.org/wiki/Foreign_function_interface) means "Foreign Function Interface", more information can be found in the link.
@@ -55,16 +51,16 @@ make ffi/wgpu-remote.h
 The headers will be located in the [ffi](https://github.com/gfx-rs/wgpu/tree/master/ffi) folder in the repository.
 
 ## Generating static library
-Both the [wgpu](https://github.com/gfx-rs/wgpu/tree/master/wgpu-native) and the [wgpu-remote](https://github.com/gfx-rs/wgpu/tree/master/wgpu-remote) Rust code can be compiled seperately into a static library.
+Both the [wgpu](https://github.com/gfx-rs/wgpu/tree/master/wgpu-native) and the [wgpu-remote](https://github.com/gfx-rs/wgpu/tree/master/wgpu-remote) Rust code can be compiled separately into a static library.
 
 In the Makefile, the static library commands are prefixed by `lib-`. 
 
-To generate the Wgpu static library, use the following command:
+To generate the wgpu static library, use the following command:
 ```bash
 make lib-native
 ```
 
-To generate the Wgpu remote static library, use the following command:
+To generate the wgpu remote static library, use the following command:
 ```bash
 make lib-remote
 ```
