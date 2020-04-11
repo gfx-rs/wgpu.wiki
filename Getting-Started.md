@@ -16,7 +16,7 @@ To build wgpu:
 - (Windows only) Updated Windows SDK
 
 To build wgpu examples:
-- C compiler (e.g. [MSVC](https://visualstudio.microsoft.com/vs/features/cplusplus/), [Clang](https://clang.llvm.org/), or [GCC](https://gcc.gnu.org/)
+- C compiler which matches the Rust target (e.g. [MSVC](https://visualstudio.microsoft.com/vs/features/cplusplus/), [Clang](https://clang.llvm.org/), or [GCC](https://gcc.gnu.org/))
 - [GLFW 3](https://www.glfw.org/)
 - (Windows only) [MSBuild](https://docs.microsoft.com/en-us/visualstudio/msbuild/msbuild?view=vs-2019)
 
