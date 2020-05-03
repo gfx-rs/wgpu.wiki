@@ -25,6 +25,8 @@ If the validation is clean, and you are getting incorrect rendering or computing
 
 As `wgpu` is a Rust project, all the regular methods of debugging would work. It's convenient to launch an application from XCode (e.g. as an "External build system" type project), or Visual Studio (just go to "Open Project" and select the executable, adjust the path and parameters).
 
+When looking at a crash/panic, first step is typically enabling `RUST_BACKTRACE=1` in the environment. This will spew out the stack trace, which helps you to locate the problem.
+
 ## Rubber Duck Debugging
 
 Hop on to "#wgpu:matrix.org" and try to explain what happens and why. Maybe we listen. Maybe you'll figure out the answer by then ;)
