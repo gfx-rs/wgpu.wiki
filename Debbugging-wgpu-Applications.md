@@ -36,5 +36,4 @@ There is a `trace_path` optional parameter in [request_device](https://github.co
 cd player
 cargo run --features winit -- <trace_folder_path>
 ```
-
-Read more at https://github.com/gfx-rs/wgpu/pull/619
+Read more at [initial PR](https://github.com/gfx-rs/wgpu/pull/619).
