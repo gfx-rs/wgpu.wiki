@@ -21,6 +21,8 @@ If the validation is clean, and you are getting incorrect rendering or computing
   - RenderDoc can be used on Windows and Linux to capture Vulkan, D3D, and OpenGL.
   - XCode has powerful Metal GPU capture support with full shader debugging.
 
+In order to run your application from XCode, you can create an empty project, select your executable binary, and provide the command line parameters in the project settings.
+
 ## CPU Debugging
 
 As `wgpu` is a Rust project, all the regular methods of debugging would work. It's convenient to launch an application from XCode (e.g. as an "External build system" type project), or Visual Studio (just go to "Open Project" and select the executable, adjust the path and parameters).
