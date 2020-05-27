@@ -1,11 +1,11 @@
 Table of Contents:
-- [Do: create temporary mapped buffers when updating data.](#do-create-temporary-mapped-buffers-when-updating-data)
+- [Don't: create temporary mapped buffers when updating data.](#dont-create-temporary-mapped-buffers-when-updating-data)
 - [Do: group resource bindings by the change frequency, start from the lowest.](#do-group-resource-bindings-by-the-change-frequency-start-from-the-lowest)
 - [Don't: create many resources (buffers or textures) per frame.](#dont-create-many-resources-buffers-or-textures-per-frame)
 - [Don't: submit many times per frame.](#dont-submit-many-times-per-frame)
 
-### Do: create temporary mapped buffers when updating data.
-Buffers are easy for a WebGPU implementation to re-use internally. Creating a buffer therefore is more often than not a lightweight operation that one can afford to do a few times per frame. Newly created vertex and index buffers can be used right away. For buffers of other usage it may be more convenient to issue a `copy_buffer_to_buffer` command to copy the newly uploaded data from the temporary buffer to a target buffer. For textures, `copy_buffer_to_texture` is the only way to update the contents.
+### Don't: create temporary mapped buffers when updating data.
+Instead, `write_buffer` and `write_texture` can be used on a `Queue`, conveniently. If you are uploading a lot of data that is generated (as opposed to already be sitting in a data vector), it may be more efficient to recycle staging buffers in a pool.
 
 ### Do: group resource bindings by the change frequency, start from the lowest.
 For example, put per-frame resources into bind group 0, per-pass resources into bind group 1, and per-material resources in bind group 2. This allows the WebGPU implementation to keep the other bindings intact, reducing the state changes.
