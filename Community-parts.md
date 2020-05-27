@@ -3,4 +3,5 @@ It's important for Mozilla engineering to understand which parts of this project
 Here is the list of logic parts that are not needed by Gecko:
   - separation of `wgpu-types` from `wgpu-core`
   - everything around surfaces, swap chains, and presentation
+  - buffer mapping
   - multi-threading support
