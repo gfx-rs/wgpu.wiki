@@ -5,3 +5,4 @@ Here is the list of logic parts that are not needed by Gecko:
   - everything around surfaces, swap chains, and presentation
   - buffer mapping
   - multi-threading support
+  - native-only extensions
