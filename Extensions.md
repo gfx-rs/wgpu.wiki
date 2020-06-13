@@ -1,0 +1,9 @@
+Working group:
+- [x] anisotropic filtering: [wgpu#690](https://github.com/gfx-rs/wgpu/pull/690)
+- [ ] BC textures: [gpuweb#812](https://github.com/gpuweb/gpuweb/pull/812)
+
+Experimental:
+- [ ] texel buffer views: [gpuweb#297](https://github.com/gpuweb/gpuweb/pull/297)
+- [x] bindless textures: [wgpu#711](https://github.com/gfx-rs/wgpu/pull/711), [wgpu#715](https://github.com/gfx-rs/wgpu/pull/715)
+- [ ] mesh shaders: [@MatusT fork](https://github.com/MatusT/wgpu/commit/f633a57da1b643c602a00d722db466eaf9cf0a9d)
+- [ ] ray tracing: [gpuweb#535](https://github.com/gpuweb/gpuweb/issues/535)
