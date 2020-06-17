@@ -6,14 +6,17 @@ This page describes all the tricks and tools aimed at investigating issues relat
 
 This is a big [work-in-progress](https://github.com/gfx-rs/wgpu/issues?q=is%3Aopen+is%3Aissue+label%3Avalidation), however. So in the meantime, it's useful to hear what the low-level validation has to say.
 
-On *Vulkan* and *OpenGL* we redirect all the validation output to the console. You will see it as long as:
+### Vulkan and OpenGL
+On Khronos APIs we redirect all the validation output to the console. You will see it as long as:
   1. you run a debug build
   2. you have the validation layers installed (i.e. LunarG SDK)
   2. you capture logging (with something like [env_logger](https://crates.io/crates/env_logger))
 
-On *D3D* we are requesting a debug kind of device when running in debug builds. The output goes to the "Windows Debug Output". It can be intercepted with [DeubgView](https://docs.microsoft.com/en-us/sysinternals/downloads/debugview), or you'll see it in the output window if you run the app directly from Visual Studio.
+### D3D
+We request a debug kind of device when running in debug builds. The output goes to the "Windows Debug Output". It can be intercepted with [DebugView](https://docs.microsoft.com/en-us/sysinternals/downloads/debugview), or you'll see it in the output window if you run the app directly from Visual Studio. To do that, you'll need to "Open Project" and select the executable (instead of a project file).
 
-On *Metal* you can either set `METAL_DEVICE_WRAPPER_TYPE=1` in the environment, or launch from XCode, where validation options are configurable in project menus (and enabled by default).
+### Metal
+You can either set `METAL_DEVICE_WRAPPER_TYPE=1` in the environment, or launch from XCode, where validation options are configurable in project menus (and enabled by default). To launch from XCode, you can create a project of "External Build System" type, picking `cargo` as the build system. Then you'd need to edit the target configuration and select the executable.
 
 ## GPU Debugging
 
