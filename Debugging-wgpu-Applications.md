@@ -38,7 +38,11 @@ Hop on to "#wgpu:matrix.org" and try to explain what happens and why. Maybe we l
 
 ## Tracing Infrastructure
 
-There is a `trace_path` optional parameter in [request_device](https://github.com/gfx-rs/wgpu/blob/48decb6d7886bfe85188e1765fcc84eeb0b3be3c/wgpu-core/src/instance.rs#L615). When it's set to an existing folder path, the device will be recording a trace of everything that's going on, to this folder. Once the trace is recorded, you can zip the folder and attach it to an issue. This should allow anyone, including the developers, to reproduce the issue on their machines, using the `player`:
+API tracing is built into `wgpu-core` under the "trace" feature. To record a trace through `wgpu-rs`, first make sure this feature is enabled (in wgpu-rs).
+
+There is a `trace_path` optional parameter in [request_device](https://github.com/gfx-rs/wgpu/blob/48decb6d7886bfe85188e1765fcc84eeb0b3be3c/wgpu-core/src/instance.rs#L615). When it's set to an existing folder path, the device will be recording a trace of everything that's going on, to this folder.
+
+Once the trace is recorded, you can zip the folder and attach it to an issue. This should allow anyone, including the developers, to reproduce the issue on their machines, using the `player`:
 ```bash
 cd player
 cargo run --features winit -- <trace_folder_path>
