@@ -13,7 +13,8 @@ On Khronos APIs we redirect all the validation output to the console. You will s
   2. you capture logging (with something like [env_logger](https://crates.io/crates/env_logger))
 
 ### D3D
-We request a debug kind of device when running in debug builds. The output goes to the "Windows Debug Output". It can be intercepted with [DebugView](https://docs.microsoft.com/en-us/sysinternals/downloads/debugview), or you'll see it in the output window if you run the app directly from Visual Studio. To do that, you'll need to "Open Project" and select the executable (instead of a project file).
+
+See https://github.com/gfx-rs/gfx/wiki/Debugging-D3D
 
 ### Metal
 You can either set `METAL_DEVICE_WRAPPER_TYPE=1` in the environment, or launch from XCode, where validation options are configurable in project menus (and enabled by default). To launch from XCode, you can create a project of "External Build System" type, picking `cargo` or any other command as the build system. Then you'd need to edit the target configuration and select the executable.
