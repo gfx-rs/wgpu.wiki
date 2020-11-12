@@ -1,6 +1,7 @@
 Working group:
 - [x] anisotropic filtering: [wgpu#690](https://github.com/gfx-rs/wgpu/pull/690)
 - [x] BC textures: [gpuweb#812](https://github.com/gpuweb/gpuweb/pull/812)
+- [ ] Queries [wgpu#721](https://github.com/gfx-rs/wgpu/issues/721)
 
 Experimental:
 - [x] border sampler address mode [wgpu#890](https://github.com/gfx-rs/wgpu/issues/890)
