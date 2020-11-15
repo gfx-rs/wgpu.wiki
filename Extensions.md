@@ -11,4 +11,4 @@ Experimental:
 - [ ] mesh shaders: [@MatusT fork](https://github.com/MatusT/wgpu/commit/f633a57da1b643c602a00d722db466eaf9cf0a9d)
 - [ ] ray tracing: [gpuweb#535](https://github.com/gpuweb/gpuweb/issues/535)
 - [ ] floating-point atomics: [wgpu#1020](https://github.com/gfx-rs/wgpu/issues/1020)
-- [ ] texture swizzling: [wgpu#1028](ttps://github.com/gfx-rs/wgpu/issues/1028)
+- [ ] texture swizzling: [wgpu#1028](https://github.com/gfx-rs/wgpu/issues/1028)
