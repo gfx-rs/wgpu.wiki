@@ -1,5 +1,3 @@
-# Known Driver Issues
-
 This page lists known issues with drivers that are not, or cannot, be worked
 around by wgpu.
 
