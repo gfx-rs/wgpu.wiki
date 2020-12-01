@@ -44,6 +44,16 @@ susceptible to the same issue.
   It can be worked around by replacing the Microsoft OEM driver with the
   generic Intel driver.
 
+## Intel / DX11
+
+- **Buffer write not synchronized with draw**
+
+  | Property         | Values observed  |
+  | ---------------- | ---------------- |
+  | Operating System | Windows          |
+
+  Buffer upload isn't being properly synchronized with the draw call that is using it. This is entirely on the driver to get right, there is no way to do manual sync.
+
 ## Intel / All
 
 - **Cannot combine MSAA with Srgb resolve**
