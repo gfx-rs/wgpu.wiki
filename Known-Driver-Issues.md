@@ -48,6 +48,8 @@ susceptible to the same issue.
 
 - **Buffer write not synchronized with draw**
 
+  https://github.com/gfx-rs/wgpu/issues/1060
+
   | Property         | Values observed  |
   | ---------------- | ---------------- |
   | Operating System | Windows          |
