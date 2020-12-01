@@ -13,7 +13,7 @@ susceptible to the same issue.
 
   | Property         | Values observed  |
   | ---------------- | ---------------- |
-  | Operating System | Windows          |
+  | Operating System | Windows 10 64-bit |
   | Driver OEM       | Intel, Microsoft |
   | Driver Version   | 27.20.100.8935   |
 
@@ -33,7 +33,7 @@ susceptible to the same issue.
 
   | Property         | Values observed |
   | ---------------- | --------------- |
-  | Operating System | Windows         |
+  | Operating System | Windows 10 64-bit |
   | Driver OEM       | Microsoft       |
   | Driver Version   | 26.20.100.7639  |
 
@@ -69,3 +69,20 @@ susceptible to the same issue.
   Attempting to do MSAA resolve at the same time as Srgb resolve will cause
   MSAA to not work and the clear color to not be properly converted into
   Srgb.
+
+## Nvidia / Vulkan
+
+- **Hang/panic/device loss after specific render sequence**
+
+  https://github.com/gfx-rs/wgpu/issues/983
+
+  | Property         | Values observed |
+  | ---------------- | --------------- |
+  | Operating System | Windows 10 64-bit |
+  | GPU              | Geforce RTX 2080 Ti |
+  | Driver Name      | GeForce Game Ready Driver |
+  | Driver Version   | 456.38, 457.09, 457.30 |
+
+  Does not occur on driver version 452.06.
+
+  After submitting a frame to wgpu, Vulkan seems to become unstable and this manifests itself in a few ways.
