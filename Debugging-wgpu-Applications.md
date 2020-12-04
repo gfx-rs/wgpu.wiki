@@ -19,7 +19,7 @@ See https://github.com/gfx-rs/gfx/wiki/Debugging-D3D
 ### Metal
 You can either set `METAL_DEVICE_WRAPPER_TYPE=1` in the environment, or launch from XCode, where validation options are configurable in project menus (and enabled by default). To launch from XCode, you can create a project of "External Build System" type, picking `cargo` or any other command as the build system. Then you'd need to edit the target configuration and select the executable.
 
-A full guide that explains how to launch from Xcode is available in [Debugging with Xcode](Debugging-with-Xcode.md).
+A full guide that explains how to launch from Xcode is available in [Debugging with Xcode](https://github.com/gfx-rs/wgpu/wiki/Debugging-with-Xcode).
 
 ## GPU Debugging
 
