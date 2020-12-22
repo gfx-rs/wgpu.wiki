@@ -51,3 +51,7 @@ cd player
 cargo run --features winit -- <trace_folder_path>
 ```
 Read more at [initial PR](https://github.com/gfx-rs/wgpu/pull/619).
+
+### Running in Gecko
+
+If you encounter a problem with something that runs fine outside of Gecko but fails to run in Gecko, there is a way to trace the API use by the browser. Simply run Firefox Nightly (with prefs enabled for WebGPU, obviously) under `WGPU_TRACE` environment pointing to a writable folder, and it will record the API trace. This trace can be replayed as usual, or even compared to a trace you can get by running the same application natively, to find out what the browser doesn't do right.
