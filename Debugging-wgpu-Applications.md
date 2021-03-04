@@ -2,7 +2,7 @@ This page describes all the tricks and tools aimed at investigating issues relat
 
 ## Native API Validation
 
-`wgpu` goal is to guarantee that only valid workloads reach the low-level APIs under the hood. If anything is not correct, we are going to complain about it. You should never need to listen to the low-level API complains.
+`wgpu`'s goal is to guarantee that only valid workloads reach the low-level APIs under the hood. If anything is not correct, we are going to complain about it. You should never need to listen to the low-level API complains.
 
 This is a big [work-in-progress](https://github.com/gfx-rs/wgpu/issues?q=is%3Aopen+is%3Aissue+label%3Avalidation), however. So in the meantime, it's useful to hear what the low-level validation has to say.
 
