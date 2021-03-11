@@ -48,7 +48,7 @@ There is a `trace_path` optional parameter in [request_device](https://github.co
 Once the trace is recorded, you can zip the folder and attach it to an issue. This should allow anyone, including the developers, to reproduce the issue on their machines, using the `player`:
 ```bash
 cd player
-cargo run --features winit -- <trace_folder_path>
+cargo run --features cross,winit -- <trace_folder_path>
 ```
 Read more at [initial PR](https://github.com/gfx-rs/wgpu/pull/619).
 
