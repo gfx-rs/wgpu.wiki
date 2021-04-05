@@ -25,6 +25,7 @@ A full guide that explains how to launch from Xcode is available in [Debugging w
 
 If the validation is clean, and you are getting incorrect rendering or computing, it's time to dive into GPU debugging. Many tools exist today:
   - RenderDoc can be used on Windows and Linux to capture Vulkan, D3D, and OpenGL.
+  - PIX can be used on Windows to capture D3D12
   - XCode has powerful Metal GPU capture support with full shader debugging.
 
 In order to run your application from XCode, you can create an empty project, select your executable binary, and provide the command line parameters in the project settings.
