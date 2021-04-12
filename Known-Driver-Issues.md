@@ -44,6 +44,18 @@ susceptible to the same issue.
   It can be worked around by replacing the Microsoft OEM driver with the
   generic Intel driver.
 
+- **`CreatePlacedResource` TDRs**
+
+  https://github.com/gfx-rs/wgpu/issues/1319
+
+  | Property         | Values observed |
+  | ---------------- | --------------- |
+  | Operating System | Windows 10 64-bit, build 19042 |
+  | GPU              | HD Graphics 4600 |
+  | Driver Version   | 20.19.15.5171 |
+
+  Reported in https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT/issues/44
+
 ## Intel / DX11
 
 - **Buffer write not synchronized with draw**
@@ -86,3 +98,30 @@ susceptible to the same issue.
   Does not occur on driver version 452.06.
 
   After submitting a frame to wgpu, Vulkan seems to become unstable and this manifests itself in a few ways.
+
+## WARP / D3D12
+
+- **CPU descriptors are used after `CopyDescriptors`**
+
+  https://github.com/gfx-rs/wgpu/issues/1002
+
+  | Property         | Values observed.  |
+  | ---------------- | ----------------- |
+  | Operating System | Windows 10 64-bit |
+
+## AMD / D3D12
+
+- **Updating partial texture data doesn't show up**
+
+  https://github.com/gfx-rs/wgpu/issues/1306
+
+  | Property         | Values observed |
+  | ---------------- | --------------- |
+  | Operating System | Windows 10 64-bit |
+  | GPU              | Ryzen 3500U |
+  | Driver Name      | ? |
+  | Driver Version   | ? |
+
+  When a texture only gets partially updated, sampling from it returns zeroes.
+
+  Issue has been reported directly to AMD.
