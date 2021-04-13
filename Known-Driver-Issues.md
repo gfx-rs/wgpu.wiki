@@ -101,6 +101,8 @@ susceptible to the same issue.
   If only the first 40 bytes were filled, the fill buffer is called with an offset of 40,
   but the driver ends up erasing all the data starting with offset 32.
 
+  Issue reported directly to NVidia level 2 support team, ticket 210412-000661
+
 ## WARP / D3D12
 
 - **CPU descriptors are used after `CopyDescriptors`** - [wgpu#1002](https://github.com/gfx-rs/wgpu/issues/1002)
