@@ -99,6 +99,20 @@ susceptible to the same issue.
 
   After submitting a frame to wgpu, Vulkan seems to become unstable and this manifests itself in a few ways.
 
+- **`write_buffer` only works when aligned to 16**
+
+  https://github.com/gfx-rs/wgpu/issues/983
+
+  | Property         | Values observed |
+  | ---------------- | --------------- |
+  | Operating System | Windows 10 64-bit |
+  | GPU              | Geforce GTX 1050, 1070 |
+  | Driver Version   | 27.21.14.5256, 27.21.14.6589 |
+
+  We issue `vkCmdFillBuffer` for the uninitialized area of a buffer.
+  If only the first 40 bytes were filled, the fill buffer is called with an offset of 40,
+  but the driver ends up erasing all the data starting with offset 32.
+
 ## WARP / D3D12
 
 - **CPU descriptors are used after `CopyDescriptors`**
