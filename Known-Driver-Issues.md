@@ -25,11 +25,9 @@ susceptible to the same issue.
 
 ## Intel / DirectX 12
 
-- **Offset after resizing window**
+- **Offset after resizing window** - [wgpu-rs#647](https://github.com/gfx-rs/wgpu-rs/issues/647)
 
   ![Recording](img/intel_dx12_offset.gif)
-
-  https://github.com/gfx-rs/wgpu-rs/issues/647
 
   | Property         | Values observed |
   | ---------------- | --------------- |
@@ -44,9 +42,7 @@ susceptible to the same issue.
   It can be worked around by replacing the Microsoft OEM driver with the
   generic Intel driver.
 
-- **`CreatePlacedResource` TDRs**
-
-  https://github.com/gfx-rs/wgpu/issues/1319
+- **`CreatePlacedResource` TDRs** - [wgpu#1319](https://github.com/gfx-rs/wgpu/issues/1319)
 
   | Property         | Values observed |
   | ---------------- | --------------- |
@@ -58,9 +54,7 @@ susceptible to the same issue.
 
 ## Intel / DX11
 
-- **Buffer write not synchronized with draw**
-
-  https://github.com/gfx-rs/wgpu/issues/1060
+- **Buffer write not synchronized with draw** - [wgpu#1060](https://github.com/gfx-rs/wgpu/issues/1060)
 
   | Property         | Values observed  |
   | ---------------- | ---------------- |
@@ -70,9 +64,7 @@ susceptible to the same issue.
 
 ## Intel / All
 
-- **Cannot combine MSAA with Srgb resolve**
-
-  https://github.com/gfx-rs/wgpu/issues/725
+- **Cannot combine MSAA with Srgb resolve** - [wgpu#725](https://github.com/gfx-rs/wgpu/issues/725)
 
   | Property         | Values observed |
   | ---------------- | --------------- |
@@ -84,9 +76,7 @@ susceptible to the same issue.
 
 ## Nvidia / Vulkan
 
-- **Hang/panic/device loss after specific render sequence**
-
-  https://github.com/gfx-rs/wgpu/issues/983
+- **Hang/panic/device loss after specific render sequence** - [wgpu#983](https://github.com/gfx-rs/wgpu/issues/983)
 
   | Property         | Values observed |
   | ---------------- | --------------- |
@@ -99,9 +89,7 @@ susceptible to the same issue.
 
   After submitting a frame to wgpu, Vulkan seems to become unstable and this manifests itself in a few ways.
 
-- **`write_buffer` only works when aligned to 16**
-
-  https://github.com/gfx-rs/wgpu/issues/1323
+- **`write_buffer` only works when aligned to 16** - [wgpu#1323](https://github.com/gfx-rs/wgpu/issues/1323)
 
   | Property         | Values observed |
   | ---------------- | --------------- |
@@ -115,9 +103,7 @@ susceptible to the same issue.
 
 ## WARP / D3D12
 
-- **CPU descriptors are used after `CopyDescriptors`**
-
-  https://github.com/gfx-rs/wgpu/issues/1002
+- **CPU descriptors are used after `CopyDescriptors`** - [wgpu#1002](https://github.com/gfx-rs/wgpu/issues/1002)
 
   | Property         | Values observed.  |
   | ---------------- | ----------------- |
@@ -125,9 +111,7 @@ susceptible to the same issue.
 
 ## AMD / D3D12
 
-- **Updating partial texture data doesn't show up**
-
-  https://github.com/gfx-rs/wgpu/issues/1306
+- **Updating partial texture data doesn't show up** - [wgpu#1306](https://github.com/gfx-rs/wgpu/issues/1306)
 
   | Property         | Values observed |
   | ---------------- | --------------- |
