@@ -101,7 +101,7 @@ susceptible to the same issue.
 
 - **`write_buffer` only works when aligned to 16**
 
-  https://github.com/gfx-rs/wgpu/issues/983
+  https://github.com/gfx-rs/wgpu/issues/1323
 
   | Property         | Values observed |
   | ---------------- | --------------- |
