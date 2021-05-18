@@ -15,3 +15,4 @@ Experimental:
 - [ ] texture swizzling: [wgpu#1028](https://github.com/gfx-rs/wgpu/issues/1028)
 - [ ] min/max filtering: [wgpu#1065](https://github.com/gfx-rs/wgpu/issues/1065), [gpuweb#1283](https://github.com/gpuweb/gpuweb/pull/1283)
 - [ ] swapchain compute access: [wgpu#1396](https://github.com/gfx-rs/wgpu/issues/1396)
+- [ ] incremental present: [wgpu#1397](https://github.com/gfx-rs/wgpu/issues/1397)
