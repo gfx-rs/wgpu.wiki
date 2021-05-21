@@ -16,3 +16,11 @@ Experimental:
 - [ ] min/max filtering: [wgpu#1065](https://github.com/gfx-rs/wgpu/issues/1065), [gpuweb#1283](https://github.com/gpuweb/gpuweb/pull/1283)
 - [ ] swapchain compute access: [wgpu#1396](https://github.com/gfx-rs/wgpu/issues/1396)
 - [ ] incremental present: [wgpu#1397](https://github.com/gfx-rs/wgpu/issues/1397)
+
+TODO:
+* Dual-source blending.
+* Support of R[GBA]16unorm R[GBA]16snorm textures.
+* Support of ASTC texture format.
+* Coherent/Volatile storage buffer access.
+* findMSB()/findLSB() intrinsics.
+* Viewport array support.
