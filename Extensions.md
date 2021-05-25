@@ -18,7 +18,7 @@ Experimental:
 - [ ] incremental present: [wgpu#1397](https://github.com/gfx-rs/wgpu/issues/1397)
 
 TODO:
-* Dual-source blending.
+* Dual-source blending: [gpuweb#391](https://github.com/gpuweb/gpuweb/issues/391)
 * Support of R[GBA]16unorm R[GBA]16snorm textures.
 * Support of ASTC texture format.
 * Coherent/Volatile storage buffer access.
