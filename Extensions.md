@@ -20,7 +20,7 @@ Experimental:
 TODO:
 * Dual-source blending: [gpuweb#391](https://github.com/gpuweb/gpuweb/issues/391)
 * Support of R[GBA]16unorm R[GBA]16snorm textures.
-* Support of ASTC texture format.
+* Support of ASTC texture format: [gpuweb#144](https://github.com/gpuweb/gpuweb/issues/144)
 * Coherent/Volatile storage buffer access.
 * findMSB()/findLSB() intrinsics.
 * Viewport array support.
