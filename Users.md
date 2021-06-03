@@ -1,0 +1,76 @@
+Learning materials:
+- [Learn wgpu tutorial](https://github.com/sotrh/learn-wgpu)
+- [Draw you a triangle for great good](https://github.com/dwbrite/wgpu-rendering-project/wiki/Draw-You-a-Triangle-for-Great-Good)
+
+Runtimes:
+- [Deno](https://deno.land/) JS/TS runtime
+
+[[Middleware|Encapsulating Graphics Work#middleware-libraries]] Libraries that can integrate with your existing `wgpu` application:
+
+- [iced](https://github.com/hecrj/iced) - a cross-platform GUI library
+- [terra](https://github.com/fintelia/terra) - large scale terrain renderer
+- [wgpu_glyph](https://github.com/hecrj/wgpu_glyph) - for your text-y rendering needs
+- [wgpu-pbr](https://github.com/tedsta/wgpu-pbr) - realtime PBR renderer for games
+- [ReUI](https://github.com/lain-dono/reui) - Renderer for User Interface
+- [emu](https://github.com/calebwin/emu) - a GPGPU compute library
+- [smaa-rs](https://github.com/fintelia/smaa-rs) - Post process anti-aliasing
+
+Libraries that work with `wgpu`:
+
+- [coffee](https://github.com/hecrj/coffee) - a whole 2D engine
+- [rgx](https://github.com/cloudhead/rgx) - a 2D graphics library
+- [imgui-wgpu](https://github.com/Yatekii/imgui-wgpu-rs) - Dear ImGui interfacing
+- [pixels](https://github.com/parasyte/pixels) - the easiest way to create a hardware-accelerated pixel frame buffer
+- [kas](https://github.com/dhardy/kas) - toolKit Abstraction System
+- [oxidator](https://github.com/Ruddle/oxidator) - RTS game engine
+- [nannou](https://github.com/nannou-org/nannou) - a creative coding framework
+- [harmony](https://github.com/StarArawn/harmony) - a modern 2D/3D engine
+- [brawlib](https://github.com/rukai/brawllib_rs) - brawl file parser
+- [riddle](https://github.com/vickles/riddle) - an SDL-like native library
+- [dotrix](https://github.com/lowenware/dotrix) - 3D game engine for the "Mystic Game"
+- [rend3](https://github.com/BVE-Reborn/rend3) - easy 3D library
+
+Libraries that have support for `wgpu`:
+
+- [conrod](https://github.com/PistonDevelopers/conrod) - shader-based UI
+- [grr-2d](https://github.com/norse-rs/grr-2d) - experimental 2D renderer
+- [lyon](https://github.com/nical/lyon) - a path tessellation library
+- [thyme](https://github.com/Grokmoo/thyme) - theme-able immediate mode GUI
+- [egui](https://github.com/emilk/egui) - pure Rust UI library
+- [femtovg](https://github.com/adamnemecek/femtovg) - a 2D rendering library
+
+Applications using `wgpu`:
+- https://github.com/dskart/rustcraft (A simple Minecraft like engine)
+- https://github.com/kvark/vange-rs (A Vangers game clone)
+- https://git.koesters.xyz/timo/nbodysim (Physics N-body simulation)
+- https://github.com/arnfaldur/deeper (rogue-like game and engine)
+- https://github.com/kunalmohan/dodge-game (Simple driving game)
+- https://github.com/expenses/hectic-rs (Small bullet hell game)
+- https://github.com/MatusT/vis2-molecules (Render molecular structures)
+- https://github.com/Wumpf/blub (3D fluid simulation)
+- https://github.com/BVE-Reborn/bve-reborn (train simulator)
+- https://github.com/cormac-obrien/richter (Quake renderer)
+- https://github.com/Uriopass/Egregoria (society simulator)
+- https://github.com/Vurich/goeld (half life clone)
+- https://github.com/paulkernfeld/glx (city renderer)
+- https://github.com/JMS55/sandbox (falling sand game)
+- https://github.com/PolyMeilex/Neothesia (midi visualizer)
+- https://github.com/antonok-edm/ampli-Fe (cross-platform VST2 plugin UI)
+- https://github.com/Uriopass/Egregoria (society simulator)
+- https://github.com/khuttun/labyrinth (labyrinth marble game)
+- https://github.com/Yatekii/sailor (Open Street Map renderer)
+- https://github.com/sajattack/wgputris (wgpu tetris clone)
+- https://github.com/infinitesnow/kaleidoscope (?)
+- https://github.com/ruffle-rs/ruffle (Flash player)
+- https://github.com/expenses/cheese (game about mice), also [on itch.io](https://expenses.itch.io/cheese)
+- https://github.com/Technici4n/voxel-rs (minecraft clone)
+- https://github.com/adamnemecek/shadertoy (shadertoy)
+- https://github.com/dskart/rustcraft (another minecraft clone)
+- https://ldjam.com/events/ludum-dare/48/depth-first-search (space dogfighting game)
+- https://github.com/niklaskorz/linon/ (non-linear ray casting)
+
+Commercial applications:
+- ~~https://www.dungeonfog.com/~~
+
+Other interesting projects:
+- https://www.mattkeeter.com/projects/rayray/ (ray-tracer with wgpu-native on Zig)
