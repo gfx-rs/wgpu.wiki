@@ -68,6 +68,7 @@ Applications using `wgpu`:
 - https://github.com/dskart/rustcraft (another minecraft clone)
 - https://ldjam.com/events/ludum-dare/48/depth-first-search (space dogfighting game)
 - https://github.com/niklaskorz/linon/ (non-linear ray casting)
+- https://github.com/bmatthieu3/wgpu-sky-rendering (allsky projection rendering)
 
 Commercial applications:
 - ~~https://www.dungeonfog.com/~~
