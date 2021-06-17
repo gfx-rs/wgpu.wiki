@@ -75,3 +75,4 @@ Commercial applications:
 
 Other interesting projects:
 - https://www.mattkeeter.com/projects/rayray/ (ray-tracer with wgpu-native on Zig)
+- http://perso.ens-lyon.fr/nicolas.levy/ensnano/2021/06/16/intro-to-ensnano.html
