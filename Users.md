@@ -38,6 +38,7 @@ Libraries that have support for `wgpu`:
 - [thyme](https://github.com/Grokmoo/thyme) - theme-able immediate mode GUI
 - [egui](https://github.com/emilk/egui) - pure Rust UI library
 - [femtovg](https://github.com/adamnemecek/femtovg) - a 2D rendering library
+- [nokhwa](https://github.com/l1npengtul/nokhwa) - webcam capture
 
 Applications using `wgpu`:
 - https://github.com/dskart/rustcraft (A simple Minecraft like engine)
