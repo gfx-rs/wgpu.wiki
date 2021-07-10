@@ -70,6 +70,7 @@ Applications using `wgpu`:
 - https://ldjam.com/events/ludum-dare/48/depth-first-search (space dogfighting game)
 - https://github.com/niklaskorz/linon/ (non-linear ray casting)
 - https://github.com/bmatthieu3/wgpu-sky-rendering (allsky projection rendering)
+- https://foo.net/projects/wgpu-life/ (game of life)
 
 Commercial applications:
 - ~~https://www.dungeonfog.com/~~
