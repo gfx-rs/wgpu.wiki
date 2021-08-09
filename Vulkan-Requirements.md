@@ -1,3 +1,3 @@
 - `fragmentStoresAndAtomics` must be enabled (see https://github.com/gpuweb/gpuweb/issues/639)
 - `maxDrawIndexedIndexValue` limit must be 32-bit
-- SPIRV storage class "storage buffer"
+- `VK_KHR_storage_buffer_storage_class`
