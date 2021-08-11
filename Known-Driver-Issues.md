@@ -113,6 +113,8 @@ susceptible to the same issue.
 
   Fragment shader sees interpolated values as 0.
 
+  Issue reported to NVidia Vulkan Support.
+
 ## WARP / D3D12
 
 - **CPU descriptors are used after `CopyDescriptors`** - [wgpu#1002](https://github.com/gfx-rs/wgpu/issues/1002)
