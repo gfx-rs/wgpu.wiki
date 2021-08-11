@@ -103,6 +103,16 @@ susceptible to the same issue.
 
   Issue reported directly to NVidia level 2 support team, ticket 210412-000661
 
+- **flat-interpolated integers come out as zeroes** - [wgpu#1775](https://github.com/gfx-rs/wgpu/issues/1775)
+
+  | Property         | Values observed |
+  | ---------------- | --------------- |
+  | Operating System | Linux |
+  | GPU              | Geforce GTX 1050 |
+  | Driver Version   | 390 |
+
+  Fragment shader sees interpolated values as 0.
+
 ## WARP / D3D12
 
 - **CPU descriptors are used after `CopyDescriptors`** - [wgpu#1002](https://github.com/gfx-rs/wgpu/issues/1002)
