@@ -16,6 +16,6 @@ Table of Contents:
   - [[Architecture]]
   - [[Extensions]]
   - [[Known Driver Issues]]
-  - [[Code-Tree-Size]]
+  - [[Code Tree Size]]
 - [[Users]].
 - [[Feedback]].
