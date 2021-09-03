@@ -18,4 +18,4 @@ Table of Contents:
   - [[Known Driver Issues]]
   - [[Code Tree Size]]
 - [List of Applications and Libraries](Users)
-- (User Feedback)[Feedback]
+- [User Feedback](Feedback)
