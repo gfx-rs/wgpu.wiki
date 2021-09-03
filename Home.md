@@ -9,7 +9,7 @@ Table of Contents:
   - [XCode](Debugging-with-Xcode)
   - [WebGPU sites](WebGPU-websites-for-Gecko-testing)
 - Best Practices:
-  - [FAQ](Frequently-Asked-Questions)
+  - [[Frequently Asked Questions]]
   - [[Do's and Dont's]]
   - [[Encapsulating Graphics Work]]
 - Internals:
