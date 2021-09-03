@@ -15,10 +15,8 @@ https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fgfx-rs%2Fwg
 
 ### Consumers of wgpu
 
-* Firefox
+* Firefox (and Servo)
   Implement JS API for using WebGPU in the browser
-* [wgpu-rs](https://github.com/gfx-rs/wgpu-rs)
-  idomatic Rust wrapper for WebGPU (for targeting both native and the web)
 * [wgpu-native](https://github.com/gfx-rs/wgpu-native)
   allows use of WebGPU through the native c api
 * [Deno](https://deno.land/)
@@ -26,22 +24,8 @@ https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fgfx-rs%2Fwg
 
 ### Major dependencies
 
-* [gfx-rs](https://github.com/gfx-rs/gfx/)
-  Vulkan-like graphics API abstraction. Also referred to as gfx-hal or just gfx
 * [Naga](https://github.com/gfx-rs/naga/)
   Shader translation and validation.
-* [gpu-alloc](https://github.com/zakarumych/gpu-alloc) and [gpu-descriptor](https://github.com/zakarumych/gpu-descriptor)
-  Implementation agnostic memory and descriptor allocators for Vulkan-like APIs.
-
-Crates
------------------------------------
-
-* [`wgpu-core`](wgpu-core)
-  WebGPU core logic on top of gfx-hal
-* [`wgpu-types`](wgpu-types)
-  Rust types shared with `wgpu-rs`
-* [`player`](player)
-  Allows to replay wgpu traces
 
 Concepts
 -----------------------------------
