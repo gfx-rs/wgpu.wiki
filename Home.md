@@ -1,8 +1,8 @@
 Welcome to the official Wiki for [Wgpu](https://github.com/gfx-rs/wgpu).
 
 Table of Contents:
-- [[Getting Started]] by running the examples.
-  - [[Running on the Web with WebGPU and WebGL]].
+- [[Getting Started]] by running the examples
+  - [[Running on the Web with WebGPU and WebGL]]
   - [[Vulkan Requirements]]
   - [About GPUs](General-Information)
 - [Debugging Applications](Debugging-wgpu-Applications)
@@ -17,5 +17,5 @@ Table of Contents:
   - [[Extensions]]
   - [[Known Driver Issues]]
   - [[Code Tree Size]]
-- [[Users]].
-- [[Feedback]].
+- [List of Applications and Libraries](Users)
+- (User Feedback)[Feedback]
