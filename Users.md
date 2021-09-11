@@ -30,6 +30,7 @@ Libraries that work with `wgpu`:
 - [dotrix](https://github.com/lowenware/dotrix) - 3D game engine for the "Mystic Game"
 - [rend3](https://github.com/BVE-Reborn/rend3) - easy 3D library
 - [BlueEngine](https://github.com/ElhamAryanpur/BlueEngine) - graphics engine
+- [easygpu](https://github.com/khonsulabs/easygpu) - simplifying wrapper
 
 Libraries that have support for `wgpu`:
 
