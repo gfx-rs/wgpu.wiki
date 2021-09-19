@@ -73,6 +73,7 @@ Applications using `wgpu`:
 - https://github.com/niklaskorz/linon/ (non-linear ray casting)
 - https://github.com/bmatthieu3/wgpu-sky-rendering (allsky projection rendering)
 - https://foo.net/projects/wgpu-life/ (game of life)
+- https://veloren.net/
 
 Commercial applications:
 - ~~https://www.dungeonfog.com/~~
