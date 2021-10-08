@@ -1,16 +1,33 @@
-Running on the web is still work-in-progress. The WebGL backend is still experimental and is missing many features and WebGPU support in browsers is only available in nightly browsers.
+Running on the web is still work-in-progress. The WebGL2 backend is still experimental and is missing many features and WebGPU support in browsers is only available in nightly browsers.
 
-#### WebGPU Support
+## WebGL2
+
+There is a script included in the WGPU repo for easily compiling and running the examples for WebGL. The script may be extended later to support running WebGPU examples, too.
+
+To use the script simply run it from the terminal. You must have `bash` installed:
+
+    ./run-wasm-example.sh [example]
+
+For instance, to run the `shadow` example:
+
+```
+$ ./run-wasm-example.sh shadow
+Compiling...
+    Finished dev [unoptimized + debuginfo] target(s) in 0.05s
+Generating bindings...
+/home/zicklag/.cargo/bin/basic-http-server
+Serving example with basic-http-server at http://localhost:1234
+```
+
+The script will look for a static file server on your machine and use the first one it finds to serve the example and print out the local address so you can connect to it in your browser.
+
+That's it! You can copy the script, or adjust the steps for your own build system to compile your own projects for WebGL.
+
+## WebGPU
 
 As of 2021-10-07, you need to enable experimental flags on your browser to use WebGPU -- for up to date browser implementation status, check [webgpu.io](https://webgpu.io). Notably, `wgpu-rs` is often ahead in catching up with upstream WebGPU API changes. We keep the `gecko` branch pointing to the code that should work on latest Firefox.
 
-#### WebGL Code Changes
-
-To use WebGL, the following changes to your code must be made:
- - When creating an instance and enumerating adapters, you must use `wgpu::BackendBit::all()`.
- - Enable the `webgl` feature of wgpu.
-
-## Compiling for WASM
+### Compiling
 
 To run examples on the `wasm32-unknown-unknown` target, first build the example as usual, then run `wasm-bindgen`:
 
@@ -29,7 +46,7 @@ RUSTFLAGS=--cfg=web_sys_unstable_apis cargo build --no-default-features --target
 wasm-bindgen --out-dir target/generated --web target/wasm32-unknown-unknown/debug/examples/hello-triangle.wasm
 ```
 
-## Setting up Wasm
+### Setting up Wasm
 
 Create an `index.html` file in `target/generated` directory and add the following code:
 
@@ -48,7 +65,7 @@ Create an `index.html` file in `target/generated` directory and add the followin
 </html>
 ```
 
-## Running the Code
+### Running the Code
 
 Now run a web server locally inside the `target/generated` directory to see the `hello-triangle` in the browser. Examples of servers are rust's
 [`simple-http-server target/generated`](https://crates.io/crates/simple-http-server),
