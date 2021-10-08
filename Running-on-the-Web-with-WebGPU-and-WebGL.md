@@ -2,7 +2,7 @@ Running on the web is still work-in-progress. The WebGL backend is still experim
 
 #### WebGPU Support
 
-As of 2021-01-23, you need to enable experimental flags on your browser to use WebGPU -- for up to date browser implementation status, check [webgpu.io](https://webgpu.io). Notably, `wgpu-rs` is often ahead in catching up with upstream WebGPU API changes. We keep the `gecko` branch pointing to the code that should work on latest Firefox.
+As of 2021-10-07, you need to enable experimental flags on your browser to use WebGPU -- for up to date browser implementation status, check [webgpu.io](https://webgpu.io). Notably, `wgpu-rs` is often ahead in catching up with upstream WebGPU API changes. We keep the `gecko` branch pointing to the code that should work on latest Firefox.
 
 #### WebGL Code Changes
 
@@ -29,7 +29,7 @@ RUSTFLAGS=--cfg=web_sys_unstable_apis cargo build --no-default-features --target
 wasm-bindgen --out-dir target/generated --web target/wasm32-unknown-unknown/debug/examples/hello-triangle.wasm
 ```
 
-## Setting up WebGPU
+## Setting up Wasm
 
 Create an `index.html` file in `target/generated` directory and add the following code:
 
@@ -46,38 +46,6 @@ Create an `index.html` file in `target/generated` directory and add the followin
     </script>
   </body>
 </html>
-```
-
-## Setting up WebGL
-
-First you need to copy the following files from spirv-cross's [wasm folder](https://github.com/grovesNL/spirv_cross/tree/master/wasm)
-and into your `target/generated`:
-
-- [`spirv_cross_wrapper_glsl.wasm`](https://github.com/grovesNL/spirv_cross/raw/master/wasm/spirv_cross_wrapper_glsl.wasm)
-- [`spirv_cross_wrapper_glsl.js`](https://github.com/grovesNL/spirv_cross/raw/master/wasm/spirv_cross_wrapper_glsl.js)
-
-Then, create an `index.html` file in `target/generated` directory and add the following code:
-
-```html
-<html>
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  </head>
-<body>
-  <script src="./spirv_cross_wrapper_glsl.js"></script>
-  <script type="module">
-    import init from "./hello-triangle.js"; <!-- Change this file to the name of the example you are using -->
-    window.addEventListener("load", () => {
-      const module = window.sc_internal_wrapper().then(module => {
-        window.sc_internal = module;
-        init();
-      });
-    });
-  </script>
-  </body>
-</html>
-
 ```
 
 ## Running the Code
