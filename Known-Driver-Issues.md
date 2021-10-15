@@ -23,6 +23,19 @@ susceptible to the same issue.
   The issue can be worked around by disabling the discrete GPU or by
   renaming the program to something other than `cube`.
 
+- **Hangs when the same semaphore is signalled and waited upon**
+
+  | Property         | Values observed  |
+  | ---------------- | ---------------- |
+  | Operating System | Linux 5.14 |
+  | Driver OEM       | Intel |
+  | Driver Version   | Mesa 21.2.3   |
+
+  Using a "relay" semaphore confuses Intel driver in Mesa.
+  Reported in https://gitlab.freedesktop.org/mesa/mesa/-/issues/5508
+
+  Can be worked around by only doing one submission per frame.
+
 ## Intel / DirectX 12
 
 - **Offset after resizing window** - [wgpu-rs#647](https://github.com/gfx-rs/wgpu-rs/issues/647)
