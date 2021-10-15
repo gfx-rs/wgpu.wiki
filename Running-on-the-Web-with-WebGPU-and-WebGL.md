@@ -1,5 +1,10 @@
 Running on the web is still work-in-progress. The WebGL2 backend is still experimental and is missing many features and WebGPU support in browsers is only available in nightly browsers.
 
+Both webgpu and webgl2 backends run in wasm, so you need to install this specific version of wasm-bindgen-cli:
+```
+cargo install -f wasm-bindgen-cli --version 0.2.73
+```
+
 ## WebGL2
 
 There is a script included in the WGPU repo for easily compiling and running the examples for WebGL. The script may be extended later to support running WebGPU examples, too.
@@ -34,9 +39,6 @@ To run examples on the `wasm32-unknown-unknown` target, first build the example 
 ```bash
 # Checkout `gecko` branch that matches the state of Firefox
 git checkout upstream/gecko
-
-# Install or update wasm-bindgen-cli
-cargo install -f wasm-bindgen-cli --version 0.2.73
 
 # Build with the wasm target
 # Since "cross" is enabled by default but useful for this target, we disable default features
