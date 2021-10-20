@@ -23,7 +23,7 @@ susceptible to the same issue.
   The issue can be worked around by disabling the discrete GPU or by
   renaming the program to something other than `cube`.
 
-- **Hangs when the same semaphore is signalled and waited upon**
+- **Hangs when the same semaphore is signaled and waited upon**
 
   | Property         | Values observed  |
   | ---------------- | ---------------- |
@@ -35,6 +35,19 @@ susceptible to the same issue.
   Reported in https://gitlab.freedesktop.org/mesa/mesa/-/issues/5508
 
   Can be worked around by only doing one submission per frame.
+
+- **`cmd_begin_debug_utils_label_ext` pointer is NULL**
+
+  | Property         | Values observed  |
+  | ---------------- | ---------------- |
+  | Operating System | Windows 10 Pro 21H1 |
+  | Driver OEM       | UHD Graphics 630 |
+  | Driver Version   | 24.20.100.6287   |
+
+  The extension is supported, but pointer to a function is NULL.
+
+  Escalated in https://github.com/MaikKlein/ash/issues/484
+  Still needs an upstream report.
 
 ## Intel / DirectX 12
 
