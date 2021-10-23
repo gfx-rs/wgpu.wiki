@@ -74,6 +74,7 @@ Applications using `wgpu`:
 - https://github.com/bmatthieu3/wgpu-sky-rendering (allsky projection rendering)
 - https://foo.net/projects/wgpu-life/ (game of life)
 - https://veloren.net/
+- https://github.com/sajattack/wgputris (tetris)
 
 Commercial applications:
 - ~~https://www.dungeonfog.com/~~
