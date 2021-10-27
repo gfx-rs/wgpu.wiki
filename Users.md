@@ -78,6 +78,7 @@ Applications using `wgpu`:
 
 Commercial applications:
 - ~~https://www.dungeonfog.com/~~
+- https://cryptowat.ch/apps/desktop
 
 Other interesting projects:
 - https://www.mattkeeter.com/projects/rayray/ (ray-tracer with wgpu-native on Zig)
