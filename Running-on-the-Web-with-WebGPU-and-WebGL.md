@@ -2,7 +2,7 @@ Running on the web is still work-in-progress. The WebGL2 backend is still experi
 
 Both webgpu and webgl2 backends run in wasm, so you need to install this specific version of wasm-bindgen-cli:
 ```
-cargo install -f wasm-bindgen-cli --version 0.2.76
+cargo install -f wasm-bindgen-cli --version 0.2.78
 ```
 
 ## WebGL2
