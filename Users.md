@@ -75,6 +75,7 @@ Applications using `wgpu`:
 - https://foo.net/projects/wgpu-life/ (game of life)
 - https://veloren.net/
 - https://github.com/sajattack/wgputris (tetris)
+- https://github.com/MultisampledNight/tic-tac-gpu (tic-tac-toe)
 
 Commercial applications:
 - ~~https://www.dungeonfog.com/~~
