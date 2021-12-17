@@ -11,12 +11,12 @@ There is a script included in the WGPU repo for easily compiling and running the
 
 To use the script simply run it from the terminal. You must have `bash` installed:
 
-    ./run-wasm-example.sh [example]
+    ./run-wasm-example.sh [example] webgl
 
 For instance, to run the `shadow` example:
 
 ```
-$ ./run-wasm-example.sh shadow
+$ ./run-wasm-example.sh shadow webgl
 Compiling...
     Finished dev [unoptimized + debuginfo] target(s) in 0.05s
 Generating bindings...
@@ -31,6 +31,12 @@ That's it! You can copy the script, or adjust the steps for your own build syste
 ## WebGPU
 
 As of 2021-10-07, you need to enable experimental flags on your browser to use WebGPU -- for up to date browser implementation status, check [webgpu.io](https://webgpu.io). Notably, `wgpu-rs` is often ahead in catching up with upstream WebGPU API changes. We keep the `gecko` branch pointing to the code that should work on latest Firefox.
+
+The same script can be used, just without the last argument:
+
+    ./run-wasm-example.sh [example]
+
+It does everything, assuming `wasm-bindgen` is installed. Alternatively, you can follow the steps below.
 
 ### Compiling
 
