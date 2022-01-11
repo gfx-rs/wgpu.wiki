@@ -31,6 +31,7 @@ Libraries that work with `wgpu`:
 - [rend3](https://github.com/BVE-Reborn/rend3) - easy 3D library
 - [BlueEngine](https://github.com/ElhamAryanpur/BlueEngine) - graphics engine
 - [easygpu](https://github.com/khonsulabs/easygpu) - simplifying wrapper
+- [wonnx](https://github.com/haixuanTao/wonnx) - ONNX Provider for every GPU on all platforms
 
 Libraries that have support for `wgpu`:
 
