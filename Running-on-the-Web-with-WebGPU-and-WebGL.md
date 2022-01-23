@@ -5,7 +5,7 @@ Running on the web is still work-in-progress. The WebGL2 backend is still experi
 
 wgpu examples can be run in a browser via wasm with a single command which aliases to a rust crate:
 
-    cargo run --example [example] --features webgl
+    cargo run-wasm --example [example] --features webgl
 
 For instance, to run the `shadow` example:
 
@@ -36,8 +36,6 @@ As of 2021-10-07, you need to enable experimental flags on your browser to use W
 The same script can be used, just without the last argument:
 
     cargo run-wasm --example [example]
-
-It does everything, assuming `wasm-bindgen` is installed. Alternatively, you can follow the steps below.
 
 ## Manual compilation with wasm-bindgen-cli
 
