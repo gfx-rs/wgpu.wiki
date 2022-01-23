@@ -1,46 +1,51 @@
 Running on the web is still work-in-progress. The WebGL2 backend is still experimental and is missing many features and WebGPU support in browsers is only available in nightly browsers.
 
-Both webgpu and webgl2 backends run in wasm, so you need to install this specific version of wasm-bindgen-cli:
-```
-cargo install -f wasm-bindgen-cli --version 0.2.78
-```
+## Running examples
+### WebGL2
 
-## WebGL2
+wgpu examples can be run in a browser via wasm with a single command which aliases to a rust crate:
 
-There is a script included in the WGPU repo for easily compiling and running the examples for WebGL. The script may be extended later to support running WebGPU examples, too.
-
-To use the script simply run it from the terminal. You must have `bash` installed:
-
-    ./run-wasm-example.sh [example] webgl
+    cargo run --example [example] --features webgl
 
 For instance, to run the `shadow` example:
 
+```shell
+user@machine wgpu$ cargo run-wasm --example shadow --features webgl
+    Finished release [optimized] target(s) in 0.03s
+     Running `target/release/run-wasm --example shadow --features webgl`
+   Compiling wgpu v0.12.0 (/home/user/Projects/Crates/wgpu/wgpu)
+    Finished dev [unoptimized + debuginfo] target(s) in 1.26s
+
+Serving `shadow` on http://localhost:1234
 ```
-$ ./run-wasm-example.sh shadow webgl
-Compiling...
-    Finished dev [unoptimized + debuginfo] target(s) in 0.05s
-Generating bindings...
-/home/zicklag/.cargo/bin/basic-http-server
-Serving example with basic-http-server at http://localhost:1234
-```
 
-The script will look for a static file server on your machine and use the first one it finds to serve the example and print out the local address so you can connect to it in your browser.
 
-That's it! You can copy the script, or adjust the steps for your own build system to compile your own projects for WebGL.
+That's it!
+Just point your browser at the listed address.
 
-## WebGPU
+If you want a similar setup for your project, then note that:
+* The crate is run via an alias configured at https://github.com/gfx-rs/wgpu/blob/master/.cargo/config
+* The aliased crate is located at https://github.com/gfx-rs/wgpu/tree/master/run-wasm
+* You can copy this crate + alias into the workspace of your own projects to compile your own projects for WebGL in the same way.
+Alternatively most of the logic is at https://github.com/rukai/cargo-run-wasm and you can copy and modify it into your own build system however you desire. 
+
+### WebGPU
 
 As of 2021-10-07, you need to enable experimental flags on your browser to use WebGPU -- for up to date browser implementation status, check [webgpu.io](https://webgpu.io). Notably, `wgpu-rs` is often ahead in catching up with upstream WebGPU API changes. We keep the `gecko` branch pointing to the code that should work on latest Firefox.
 
 The same script can be used, just without the last argument:
 
-    ./run-wasm-example.sh [example]
+    cargo run-wasm --example [example]
 
 It does everything, assuming `wasm-bindgen` is installed. Alternatively, you can follow the steps below.
 
-### Compiling
+## Manual compilation with wasm-bindgen-cli
 
-To run examples on the `wasm32-unknown-unknown` target, first build the example as usual, then run `wasm-bindgen`:
+First install the version of wasm-bindgen-cli that matches the version used by wgpu:
+
+    cargo install -f wasm-bindgen-cli --version 0.2.78
+
+Then build the example for wasm32-unknown-unknown and run `wasm-bindgen` on the output:
 
 ```bash
 # Checkout `gecko` branch that matches the state of Firefox
@@ -59,6 +64,7 @@ wasm-bindgen --out-dir target/generated --web target/wasm32-unknown-unknown/debu
 Create an `index.html` file in `target/generated` directory and add the following code:
 
 ```html
+<!DOCTYPE html>
 <html>
   <head>
     <meta charset="UTF-8" />
