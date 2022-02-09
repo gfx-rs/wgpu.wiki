@@ -79,6 +79,7 @@ Applications using `wgpu`:
 - https://github.com/MultisampledNight/tic-tac-gpu (tic-tac-toe)
 
 Commercial applications:
+- https://www.dims.co/
 - ~~https://www.dungeonfog.com/~~
 - https://cryptowat.ch/apps/desktop
 
