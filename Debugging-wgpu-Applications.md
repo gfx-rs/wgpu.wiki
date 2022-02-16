@@ -49,10 +49,17 @@ There is a `trace_path` optional parameter in [`wgpu::Adapter::request_device`](
 Once the trace is recorded, you can zip the folder and attach it to an issue. This should allow anyone, including the developers, to reproduce the issue on their machines, using the `player`:
 ```bash
 cd player
-cargo run --features cross,winit -- <trace_folder_path>
+cargo run --features winit -- <trace_folder_path>
 ```
 Read more at [initial PR](https://github.com/gfx-rs/wgpu/pull/619).
 
 ### Running in Gecko
 
 If you encounter a problem with something that runs fine outside of Gecko but fails to run in Gecko, there is a way to trace the API use by the browser. Simply run Firefox Nightly (with prefs enabled for WebGPU, obviously) under `WGPU_TRACE` environment pointing to a writable folder, and it will record the API trace. This trace can be replayed as usual, or even compared to a trace you can get by running the same application natively, to find out what the browser doesn't do right.
+
+To replay a capture from Firefox and inspect it in renderdoc or similar tools, it is best not to build the player with the "winit" cargo feature.
+
+When Firefox renders a WebGPU canvas, the result is done in a texture rather than a window's swap chain, and that texture is then shared and put into the screen via other means that aren't part of the wgpu trace. Since there is no window swap chain involved, renderdoc can't guess when a frame starts and ends, so it has to be helped by manually inserting begin/end capture markers.
+When built without the winit feature, the player replays the commands without rendering them into window, the player adds these markers at the begining and end of the trace whereas it doesn't when the winit feature is enabled since it assumes the trace will eventually render into the winit window's swapchain.
+
+This applies to Firefox as well as any other software using wgpu to render content into a texture but not to present that texture into a window.
