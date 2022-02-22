@@ -1,3 +1,4 @@
 - `fragmentStoresAndAtomics` must be enabled (see https://github.com/gpuweb/gpuweb/issues/639)
+- `independentBlending` must be enabled (see https://github.com/gfx-rs/wgpu/pull/2498)
 - `maxDrawIndexedIndexValue` limit must be 32-bit
 - `VK_KHR_storage_buffer_storage_class`
