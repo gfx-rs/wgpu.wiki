@@ -69,7 +69,6 @@ Applications using `wgpu`:
 - https://github.com/expenses/cheese (game about mice), also [on itch.io](https://expenses.itch.io/cheese)
 - https://github.com/Technici4n/voxel-rs (minecraft clone)
 - https://github.com/adamnemecek/shadertoy (shadertoy)
-- https://github.com/dskart/rustcraft (another minecraft clone)
 - https://ldjam.com/events/ludum-dare/48/depth-first-search (space dogfighting game)
 - https://github.com/niklaskorz/linon/ (non-linear ray casting)
 - https://github.com/bmatthieu3/wgpu-sky-rendering (allsky projection rendering)
