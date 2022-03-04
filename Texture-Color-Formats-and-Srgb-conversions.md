@@ -1,4 +1,4 @@
-### Tips and Common Misconceptions 
+## Tips and Common Misconceptions 
 ---
 
 *(The following is adapted from conversations on the wgpu users matrix channel (mainly thanks to cwfitzgerald), and saved here as a useful resource for future wgpu developers).*
@@ -13,13 +13,16 @@ The best place to start is to have an understanding of the problems and history 
 - [Hitchhikers Guide to Digital Color](https://hg2dc.com/ "Hitchhikers Guide to Digital Color")
 - [Learn OpenGL - Gamma Correction](https://learnopengl.com/Advanced-Lighting/Gamma-Correction "Learn OpenGL - Gamma Correction")
 
-### wgpu::TextureFormats - What do they do ?
+## wgpu::TextureFormats - What do they do ?
 
 There are many different texture formats you can specify for the format of your color data. This can be image data you upload from the cpu, shaded geometry rendered to intermediate textures (what we used to call frame buffers in OpenGL), compute shader targets, or geometry shaded to the window surface its self. 
 
 We won't go into all the different formats here, but it's useful to talk about 2 of the most commonly used formats and some misconceptions about how they work and what they do (and don't) do.
 
-### What are Unorm and UnormSrgb ?
+<br>
+<br>
+
+## What are Unorm and UnormSrgb ?
 
 Some of the most common formats you will see used for texture data and render targets etc are **Rgba8Unorm** and **Rgba8UnormSrgb**. So what are they and how do they relate to the issues of gamma correction, perceptually linear 'srgb' space and and physically accurate 'linear' space (as described in detail in the links above)?
 
@@ -29,6 +32,7 @@ First of all, it will be useful to clarify some terminology as the word linear a
 
 In this sense (and perhaps counter intuitively), TextureFormats ending in "Unorm" and "UnormSrgb" are BOTH in the sRGB color space, and encode their data in the same way without losing precision (as might be implied by some descriptions of 'linear' vs 'srgb'), more on this later.
 
+<br>
 <br>
 
 Here is some useful terminology to help avoid 'linear' and 'srgb' confusion: 
@@ -58,8 +62,9 @@ The inverse happens when you read from a texture:
 
 
 <br>
+<br>
 
-### Common Misconceptions and FAQs:
+## Common Misconceptions and FAQs:
 
 **Q: So Unorm textures are in 'linear' space and UnormSrgb textures are in 'srgb' space?**
 **A:** No, despite the naming you are responsible for whether the outputs of your shader represent 'scene' or 'monitor' referred values. The 'Srgb' tag on the texture format just lets the shader know that you want it to do a conversion from sRGB to linear (or more specifically 'monitor' to 'scene') when you sample it or the inverse when you write to it. 
@@ -68,8 +73,9 @@ The inverse happens when you read from a texture:
 **A:**
 
 <br>
+<br>
 
-### Tips:
+## Tips:
 - Think of TextureFormats as a combination of data resolution and data conversion functions.
 For example: **Rgba8UnormSrgb** = **Rgba8** data + **UnormSrgb** conversion step.
 - Let the gpu do the conversion work for you. Historically in webgl for example if you wanted to do physically accurate lighting, you would need to convert from linear to Srgb manually (often with an approximation like pow(col, 2.2)). By being aware of the textures you are sampling and writing to you should be able to avoid manual conversions.
