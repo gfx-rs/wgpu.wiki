@@ -1,4 +1,3 @@
-# Texture Color Formats
 ### Tips and Common Misconceptions 
 ---
 
