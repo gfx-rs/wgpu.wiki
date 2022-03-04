@@ -29,7 +29,7 @@ First of all, it will be useful to clarify some terminology as the word linear a
 
 In this sense (and perhaps counter intuitively), TextureFormats ending in "Unorm" and "UnormSrgb" are BOTH in the sRGB color space, and encode their data in the same way without losing precision (as might be implied by some descriptions of 'linear' vs 'srgb'), more on this later.
 
--
+<br>
 
 Here is some useful terminology to help avoid 'linear' and 'srgb' confusion: 
 
@@ -40,7 +40,7 @@ Here is some useful terminology to help avoid 'linear' and 'srgb' confusion:
 - the conversion from scene referred color to monitor referred color is done by the sRGB OETF (opto-electrical transfer function [light -> bits])
 - the conversion from monitor referred color to scene referred color is done by the sRGB EOTF (electro-optical transfer function [bits -> light])
 
--
+<br>
 
 Lets walk our way up the color pipeline. The OS assumes that the bits you are sending to the screen are monitor referred and in the srgb space (unless otherwise specified). It will interpret the bits this way no matter what.
 
@@ -57,7 +57,7 @@ The inverse happens when you read from a texture:
 - a **UnormSrgb** texture applies the sRGB EOTF to do monitor -> scene and then does the int -> float write.
 
 
--
+<br>
 
 ### Common Misconceptions and FAQs:
 
@@ -67,7 +67,7 @@ The inverse happens when you read from a texture:
 **Q:**
 **A:**
 
--
+<br>
 
 ### Tips:
 - Think of TextureFormats as a combination of data resolution and data conversion functions.
