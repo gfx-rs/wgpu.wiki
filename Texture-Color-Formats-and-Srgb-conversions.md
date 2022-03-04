@@ -13,13 +13,14 @@ The best place to start is to have an understanding of the problems and history 
 - [Hitchhikers Guide to Digital Color](https://hg2dc.com/ "Hitchhikers Guide to Digital Color")
 - [Learn OpenGL - Gamma Correction](https://learnopengl.com/Advanced-Lighting/Gamma-Correction "Learn OpenGL - Gamma Correction")
 
+<br>
+
 ## wgpu::TextureFormats - What do they do ?
 
 There are many different texture formats you can specify for the format of your color data. This can be image data you upload from the cpu, shaded geometry rendered to intermediate textures (what we used to call frame buffers in OpenGL), compute shader targets, or geometry shaded to the window surface its self. 
 
 We won't go into all the different formats here, but it's useful to talk about 2 of the most commonly used formats and some misconceptions about how they work and what they do (and don't) do.
 
-<br>
 <br>
 
 ## What are Unorm and UnormSrgb ?
@@ -32,7 +33,6 @@ First of all, it will be useful to clarify some terminology as the word linear a
 
 In this sense (and perhaps counter intuitively), TextureFormats ending in "Unorm" and "UnormSrgb" are BOTH in the sRGB color space, and encode their data in the same way without losing precision (as might be implied by some descriptions of 'linear' vs 'srgb'), more on this later.
 
-<br>
 <br>
 
 Here is some useful terminology to help avoid 'linear' and 'srgb' confusion: 
@@ -60,19 +60,16 @@ The inverse happens when you read from a texture:
 - a **Unorm** texture just does int -> float on read.
 - a **UnormSrgb** texture applies the sRGB EOTF to do monitor -> scene and then does the int -> float write.
 
-
-<br>
 <br>
 
 ## Common Misconceptions and FAQs:
 
-**Q: So Unorm textures are in 'linear' space and UnormSrgb textures are in 'srgb' space?**
+**Q: So Unorm textures are in 'linear' space and UnormSrgb textures are in 'srgb' space?**  
 **A:** No, despite the naming you are responsible for whether the outputs of your shader represent 'scene' or 'monitor' referred values. The 'Srgb' tag on the texture format just lets the shader know that you want it to do a conversion from sRGB to linear (or more specifically 'monitor' to 'scene') when you sample it or the inverse when you write to it. 
 
-**Q:**
+**Q:**  
 **A:**
 
-<br>
 <br>
 
 ## Tips:
