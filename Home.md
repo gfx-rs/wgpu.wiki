@@ -13,6 +13,7 @@ Table of Contents:
   - [[Frequently Asked Questions]]
   - [[Do's and Dont's]]
   - [[Encapsulating Graphics Work]]
+  - [[Texture Color Formats and Srgb conversions]]
 - Internals:
   - [[Architecture]]
   - [[Extensions]]
