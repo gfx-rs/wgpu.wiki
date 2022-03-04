@@ -9,9 +9,9 @@ Digital Color can be an extremely confusing topic and the resources in common ci
 
 The best place to start is to have an understanding of the problems and history of gamma correction. This wiki won't go deeply into this topic but some useful links can be found here:
 
-[What every coder should know about gamma.](https://blog.johnnovak.net/2016/09/21/what-every-coder-should-know-about-gamma/)
-[Hitchhikers Guide to Digital Color](https://hg2dc.com/ "Hitchhikers Guide to Digital Color")
-[Learn OpenGL - Gamma Correction](https://learnopengl.com/Advanced-Lighting/Gamma-Correction "Learn OpenGL - Gamma Correction")
+- [What every coder should know about gamma.](https://blog.johnnovak.net/2016/09/21/what-every-coder-should-know-about-gamma/)
+- [Hitchhikers Guide to Digital Color](https://hg2dc.com/ "Hitchhikers Guide to Digital Color")
+- [Learn OpenGL - Gamma Correction](https://learnopengl.com/Advanced-Lighting/Gamma-Correction "Learn OpenGL - Gamma Correction")
 
 ### wgpu::TextureFormats - What do they do ?
 
