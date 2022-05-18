@@ -7,16 +7,16 @@ wgpu examples can be run in a browser via wasm with a single command which alias
 
     cargo run-wasm --example [example] --features webgl
 
-For instance, to run the `shadow` example:
+For instance, to run the `cube` example:
 
 ```shell
-user@machine wgpu$ cargo run-wasm --example shadow --features webgl
+user@machine wgpu$ cargo run-wasm --example cube --features webgl
     Finished release [optimized] target(s) in 0.03s
-     Running `target/release/run-wasm --example shadow --features webgl`
+     Running `target/release/run-wasm --example cube --features webgl`
    Compiling wgpu v0.12.0 (/home/user/Projects/Crates/wgpu/wgpu)
     Finished dev [unoptimized + debuginfo] target(s) in 1.26s
 
-Serving `shadow` on http://localhost:1234
+Serving `cube` on http://localhost:1234
 ```
 
 
@@ -31,7 +31,7 @@ Alternatively most of the logic is at https://github.com/rukai/cargo-run-wasm an
 
 ### WebGPU
 
-As of 2021-10-07, you need to enable experimental flags on your browser to use WebGPU -- for up to date browser implementation status, check [webgpu.io](https://webgpu.io). Notably, `wgpu-rs` is often ahead in catching up with upstream WebGPU API changes. We keep the `gecko` branch pointing to the code that should work on latest Firefox.
+As of 2022-05-17, you need to enable experimental flags on your browser to use WebGPU -- for up to date browser implementation status, check [webgpu.io](https://webgpu.io). Notably, `wgpu-rs` is often ahead in catching up with upstream WebGPU API changes. We keep the `gecko` branch pointing to the code that should work on latest Firefox.
 
 The same script can be used, just without the last argument:
 
@@ -41,7 +41,7 @@ The same script can be used, just without the last argument:
 
 First install the version of wasm-bindgen-cli that matches the version used by wgpu:
 
-    cargo install -f wasm-bindgen-cli --version 0.2.78
+    cargo install -f wasm-bindgen-cli --version 0.2.80
 
 Then build the example for wasm32-unknown-unknown and run `wasm-bindgen` on the output:
 
