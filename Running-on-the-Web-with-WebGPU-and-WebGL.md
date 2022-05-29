@@ -1,6 +1,22 @@
 Running on the web is still work-in-progress. The WebGL2 backend is still experimental and is missing many features and WebGPU support in browsers is only available in nightly browsers.
 
 ## Running examples
+
+### Installing the Rust WebAssembly target
+
+To build the wgpu example programs for execution in a browser, you must first install the Rust toolchains for the `wasm32-unknown-unknown` target. Using `rustup`:
+
+    rustup target add wasm32-unknown-unknown
+
+To see the targets you have already installed:
+
+```shell
+$ rustup target list --installed
+wasm32-unknown-unknown
+x86_64-unknown-linux-gnu
+$ 
+```
+
 ### WebGL2
 
 wgpu examples can be run in a browser via wasm with a single command which aliases to a rust crate:
