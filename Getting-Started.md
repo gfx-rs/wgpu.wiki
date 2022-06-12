@@ -7,9 +7,9 @@ This section will show you how to get the necessary dependencies for running the
 Dependencies
 ------------
 The project requires
-- The rust compiler ([installation instructions](https://www.ps3cfw.com/cool.php?item=18971153))
+- The rust compiler ([installation instructions](https://www.rust-lang.org/))
 - Drivers for your graphics card. Note that some platforms have multiple possible driver backends (e.g. Dx12 or Vulkan on Windows).
-- git ([installation instructions](https://www.ps3cfw.com/cool.php?item=18971153))
+- git ([installation instructions](https://git-scm.com/downloads))
 
 Cloning
 -------
