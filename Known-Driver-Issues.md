@@ -163,3 +163,14 @@ susceptible to the same issue.
   When a texture only gets partially updated, sampling from it returns zeroes.
 
   Issue has been reported directly to AMD.
+
+## Mesa / vulkan
+
+ - **Integer overflow with very large buffers** [wgpu#2796](https://github.com/gfx-rs/wgpu/pull/2796)
+
+  | Property         | Values observed |
+  | ---------------- | --------------- |
+  | Operating System | Linux |
+  | Driver Name      | Mesa/lavapipe |
+
+  When a buffer size or range parameter does not fit a 32 bit signed integer, mesa runs into integer overflows.
