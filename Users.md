@@ -14,6 +14,7 @@ Runtimes:
 - [ReUI](https://github.com/lain-dono/reui) - Renderer for User Interface
 - [emu](https://github.com/calebwin/emu) - a GPGPU compute library
 - [smaa-rs](https://github.com/fintelia/smaa-rs) - Post process anti-aliasing
+- [encase](https://github.com/teoxoy/encase) - WGSL buffer IO helper
 
 Libraries that work with `wgpu`:
 
