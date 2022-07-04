@@ -47,7 +47,7 @@ Libraries that have support for `wgpu`:
 Applications using `wgpu`:
 - https://github.com/dskart/rustcraft (A simple Minecraft like engine)
 - https://github.com/kvark/vange-rs (A Vangers game clone)
-- https://git.koesters.xyz/timo/nbodysim (Physics N-body simulation)
+- https://github.com/timokoesters/nbodysim (Physics N-body simulation)
 - https://github.com/arnfaldur/deeper (rogue-like game and engine)
 - https://github.com/kunalmohan/dodge-game (Simple driving game)
 - https://github.com/expenses/hectic-rs (Small bullet hell game)
@@ -61,7 +61,6 @@ Applications using `wgpu`:
 - https://github.com/JMS55/sandbox (falling sand game)
 - https://github.com/PolyMeilex/Neothesia (midi visualizer)
 - https://github.com/antonok-edm/ampli-Fe (cross-platform VST2 plugin UI)
-- https://github.com/Uriopass/Egregoria (society simulator)
 - https://github.com/khuttun/labyrinth (labyrinth marble game)
 - https://github.com/Yatekii/sailor (Open Street Map renderer)
 - https://github.com/sajattack/wgputris (wgpu tetris clone)
