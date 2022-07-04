@@ -65,7 +65,6 @@ Applications using `wgpu`:
 - https://github.com/khuttun/labyrinth (labyrinth marble game)
 - https://github.com/Yatekii/sailor (Open Street Map renderer)
 - https://github.com/sajattack/wgputris (wgpu tetris clone)
-- https://github.com/infinitesnow/kaleidoscope (?)
 - https://github.com/ruffle-rs/ruffle (Flash player)
 - https://github.com/expenses/cheese (game about mice), also [on itch.io](https://expenses.itch.io/cheese)
 - https://github.com/Technici4n/voxel-rs (minecraft clone)
