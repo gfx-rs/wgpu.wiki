@@ -75,6 +75,7 @@ Applications using `wgpu`:
 - https://veloren.net/
 - https://github.com/sajattack/wgputris (tetris)
 - https://github.com/MultisampledNight/tic-tac-gpu (tic-tac-toe)
+- https://github.com/Blatko1/wgpu_snake (snake)
 - https://github.com/lapce/lapce (Lightning-fast and Powerful Code Editor)
 
 Commercial applications:
