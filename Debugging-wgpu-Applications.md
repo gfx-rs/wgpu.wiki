@@ -51,6 +51,14 @@ Once the trace is recorded, you can zip the folder and attach it to an issue. Th
 cd player
 cargo run --features winit -- <trace_folder_path>
 ```
+
+If the program crashed or was interrupted in the midst of recording, you may need to edit the trace folder's `trace.ron` file and add a closing `]` bracket to the end. When that bracket is missing, the player exits with a message like:
+
+```
+thread 'main' panicked at 'called `Result::unwrap()` on an `Err` value:
+Error { code: Eof, position: Position { line: 96233, col: 1 } }', player/src/bin/play.rs:28:70
+```
+
 Read more at [initial PR](https://github.com/gfx-rs/wgpu/pull/619).
 
 ### Running in Gecko
