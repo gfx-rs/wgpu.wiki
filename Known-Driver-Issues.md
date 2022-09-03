@@ -7,6 +7,14 @@ these are just the values where the issue has been observed. Just because
 your combination is not explicitly listed does not mean you aren't
 susceptible to the same issue.
 
+## WGSL / All
+
+- **WGSL draft Spec compliance**
+
+  As outlined in the README,
+  section [Tracking the WebGPU and WGSL draft specifications](https://github.com/gfx-rs/wgpu#tracking-the-webgpu-and-wgsl-draft-specifications), 
+  the version of WGSL implemented by WGPU will likely differ from what is in the up to date Spec.
+
 ## Intel / Vulkan
 
 - **Integrated GPU not visible to programs named `cube`**
