@@ -9,9 +9,8 @@ For WebGPU API refer to the [official specification](https://gpuweb.github.io/gp
 Relationship to other projects
 -----------------------------------
 
-TODO: Insert svg here
-
-https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fgfx-rs%2Fwgpu%2Fmaster%2Fetc%2Fbig-picture.xml
+![Big picture](https://raw.githubusercontent.com/gfx-rs/wgpu/master/etc/big-picture.png)
+<!-- Edit: https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fgfx-rs%2Fwgpu%2Fmaster%2Fetc%2Fbig-picture.xml -->
 
 ### Consumers of wgpu
 
