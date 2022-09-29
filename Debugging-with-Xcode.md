@@ -1,3 +1,5 @@
+Chinese version of [使用 Xcode 调试 wgpu 程序](https://jinleili.github.io/learn-wgpu-zh/integration-and-debugging/ios/#xcode-%E4%B8%8E-metal)
+
 First we'll start by opening Xcode and creating a new project using the menu or "Create a new Xcode project" in the startup dialog.
 
 ![Xcode Startup Dialog](img/xcode-new-project.png "Xcode Startup Dialog")
