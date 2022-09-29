@@ -2,4 +2,6 @@ wgpu does not depend on any window program, so it does not provide window creati
 
 There is no doubt that for game apps, the combination of wgpu + winit is very suitable. However, a large number of non-game apps also often need to use graphics APIs (such as charts, image filters, etc.). These apps need to use a lot of system UI components and interactions. Winit's way of taking over the entire app window is not suitable. So, it would be very useful to integrate wgpu into existing iOS and Android apps without using third-party window management libraries.
 
-[wgpu-on-app](https://github.com/jinleili/wgpu-on-app) is a complete doc and example of how to do it.
+[wgpu-on-app](https://github.com/jinleili/wgpu-on-app) is a complete doc and example of how to do it.<br>
+The doc section also has two Chinese versions of: 
+[与 iOS App 集成](https://jinleili.github.io/learn-wgpu-zh/integration-and-debugging/ios/) and [与 Android App 集成](https://jinleili.github.io/learn-wgpu-zh/integration-and-debugging/android/)
