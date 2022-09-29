@@ -4,6 +4,7 @@ Table of Contents:
 - [[Getting Started]] by running the examples
   - [[Running on the Web with WebGPU and WebGL]]
   - [[Running on Android]]
+  - [[Integrating wgpu into existing iOS and Android apps]]
   - [[Vulkan Requirements]]
   - [About GPUs](General-Information)
 - [Debugging Applications](Debugging-wgpu-Applications)
