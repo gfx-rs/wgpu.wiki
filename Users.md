@@ -80,6 +80,7 @@ Applications using `wgpu`:
 - https://github.com/lapce/lapce (Lightning-fast and Powerful Code Editor)
 
 Commercial applications:
+- https://www.rerun.io/ (Visualization infrastructure for computer vision and robotics)
 - https://www.dims.co/
 - ~~https://www.dungeonfog.com/~~
 - https://cryptowat.ch/apps/desktop
