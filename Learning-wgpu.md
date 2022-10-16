@@ -26,11 +26,11 @@ A slightly simplified overview of what you need to set up before rendering a fra
 
 ![RenderPipeline & Resource Binding diagram](https://user-images.githubusercontent.com/1220815/196025259-bd9dde60-89ab-48d2-93fd-3d54372677af.svg)
 
-_Round boxes: Temporary desc structs_
-_Cornered boxes: Resources created from a `wgpu::Device`_
+_Round boxes: Temporary desc structs_  
+_Cornered boxes: Resources created from a `wgpu::Device`_  
 _Bold: What you deal with on a per-frame basis_
 
-BindGroupLayoutEntry have (mostly) corresponding types to BindingResources.
+BindGroupLayoutEntry have (mostly) corresponding types to BindingResources.  
 Compute Pipelines follow a similar pattern.
 
 
@@ -41,9 +41,9 @@ A simplified overview of what you need to do to draw a frame.
 
 ![life of a frame diagram](https://user-images.githubusercontent.com/1220815/196025373-32a7803e-ad79-490a-881a-1858ce8a12d0.svg)
 
-_Full lines: Needed for creation_
+_Full lines: Needed for creation_  
 _Dashed lines: Providing provided as "information"_
 
-Finish consumes a `CommandEncoder`
-Submit consumes a `CommandBuffer`
+Finish consumes a `CommandEncoder`  
+Submit consumes a `CommandBuffer`  
 The `TextureView` could be from a Surface, a special target for the final output!
