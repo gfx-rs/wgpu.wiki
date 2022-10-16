@@ -41,7 +41,8 @@ Drawing a "Frame"
 
 A simplified overview of what you need to do to draw a frame.
 
-![life of a frame diagram](https://user-images.githubusercontent.com/1220815/196025373-32a7803e-ad79-490a-881a-1858ce8a12d0.svg)
+![life of a frame diagram](https://user-images.githubusercontent.com/1220815/196060082-5d1a4f51-77a5-422a-a071-43cfb07647e8.svg)
+
 
 _Full lines: Needed for creation_  
 _Dashed lines: Providing provided as "information"_
