@@ -35,22 +35,22 @@ cargo run --example cube
 ```
 
 Enabling validation layers for Vulkan
--------------------------------------
+=====================================
 When developing an application it is often useful to enable Vulkan's validation layers. They can catch errors when you are using the API incorrectly or exceeding device limits. You can read more about validation layers here: https://gpuopen.com/using-the-vulkan-validation-layers/.
 
 Validation layers are a Vulkan only feature, so they cannot be used with other backends. You can specify which backend that wgpu-rs uses in the parameters to the [Adapter::request](https://docs.rs/wgpu/0.4.0/wgpu/struct.Adapter.html#method.request) method
 
-### Installation
+## Installation
 For validation layers to work you need to install the Vulkan SDK:
 
-#### Linux
+### Linux
 Visit https://packages.lunarg.com/ to install the vulkan sdk along with some validation layers.
 Click the 'Latest Supported Release' button (which looks like it's just a header, but it is in fact a button) and follow the instructions.
 
-#### Other operating systems
+### Other operating systems
 TODO
 
-### Enabling validation layers
+## Enabling validation layers
 
 The wgpu library will enable validation layers automatically if the application is compiled in debug mode (that is if the `--release` flag is *not* passed to `cargo`) in most cases. You can also pass the environment variable VK_INSTANCE_LAYERS=VK_LAYER_KHRONOS_validation which will also enable validation layers.
 
