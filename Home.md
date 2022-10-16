@@ -3,6 +3,7 @@ Welcome to the official Wiki for [Wgpu](https://github.com/gfx-rs/wgpu).
 Table of Contents:
 - Getting Started
   - [[Running the examples]]
+  - [[Learning wgpu]]
   - [[Running on the Web with WebGPU and WebGL]]
   - [[Running on Android]]
   - [[Integrating wgpu into existing iOS and Android apps]]
