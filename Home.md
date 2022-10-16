@@ -1,11 +1,13 @@
 Welcome to the official Wiki for [Wgpu](https://github.com/gfx-rs/wgpu).
 
 Table of Contents:
-- [[Getting Started]] by running the examples
+- Getting Started
+  - [[Running the examples]]
   - [[Running on the Web with WebGPU and WebGL]]
   - [[Running on Android]]
   - [[Integrating wgpu into existing iOS and Android apps]]
   - [[Vulkan Requirements]]
+  - [[Enabling validation layers for Vulkan]]
   - [About GPUs](General-Information)
 - [Debugging Applications](Debugging-wgpu-Applications)
   - [XCode](Debugging-with-Xcode)
