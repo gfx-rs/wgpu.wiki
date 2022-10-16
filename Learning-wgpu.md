@@ -48,4 +48,4 @@ _Dashed lines: Providing provided as "information"_
 
 Finish consumes a `CommandEncoder`  
 Submit consumes a `CommandBuffer`  
-The `TextureView` could be from a Surface, a special target for the final output!
+The `TextureView` on `RenderPassColorAttachment` could be from a Surface, a special target for the final output!
