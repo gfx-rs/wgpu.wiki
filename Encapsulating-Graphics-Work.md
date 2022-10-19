@@ -36,7 +36,7 @@ impl MiddlewareRenderer {
     fn prepare(&mut self, ..);
 
     // Render using internal data and user provided renderpass
-    fn render<'rpass>(&'rpass mut self, &mut RenderPass<'pass>);
+    fn render<'rpass>(&'rpass mut self, &mut RenderPass<'rpass>);
 }
 ```
 
@@ -67,8 +67,8 @@ Ideally there should be a minimal amount of resources created per frame, but tha
 
 ### Render
 ```rust
-fn render<'rpass>(&'rpass self, &mut RenderPass<'pass>, &'rpass PerFrameData); 
-fn render<'rpass>(&'rpass self, &mut RenderPass<'pass>);
+fn render<'rpass>(&'rpass self, &mut RenderPass<'rpass>, &'rpass PerFrameData); 
+fn render<'rpass>(&'rpass self, &mut RenderPass<'rpass>);
 ```
 
 This is where the magic happens! Using the render data created during `prepare`, render everything using the provided render pass. All data is guaranteed to live long enough by the lifetimes.
