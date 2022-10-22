@@ -66,8 +66,7 @@ Then build the example for wasm32-unknown-unknown and run `wasm-bindgen` on the 
 git checkout upstream/gecko
 
 # Build with the wasm target
-# Since "cross" is enabled by default but useful for this target, we disable default features
-RUSTFLAGS=--cfg=web_sys_unstable_apis cargo build --no-default-features --target wasm32-unknown-unknown --example hello-triangle
+RUSTFLAGS=--cfg=web_sys_unstable_apis cargo build --target wasm32-unknown-unknown --example hello-triangle
 
 # Generate bindings in a `target/generated` directory for the hello-triangle example
 wasm-bindgen --out-dir target/generated --web target/wasm32-unknown-unknown/debug/examples/hello-triangle.wasm
