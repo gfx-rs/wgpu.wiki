@@ -51,7 +51,9 @@ As of 2022-09-20, you need to enable experimental flags on your browser to use W
 
 The same script can be used, just without the last argument:
 
-    cargo run-wasm --example [example]
+    RUSTFLAGS=--cfg=web_sys_unstable_apis cargo run-wasm --example [example]
+
+> **Note:** `--cfg=web_sys_unstable_apis` needs to be in `RUSTFLAGS` because webgpu is unstable and unstable APIs don't follow `web_sys` semver.
 
 ## Manual compilation with wasm-bindgen-cli
 
