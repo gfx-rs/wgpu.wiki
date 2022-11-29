@@ -5,6 +5,7 @@ Table of Contents:
   - [[Running the examples]]
   - [[Learning wgpu]]
   - [[Running on the Web with WebGPU and WebGL]]
+  - [[Running on the Web with Emscripten]]
   - [[Running on Android]]
   - [[Integrating wgpu into existing iOS and Android apps]]
   - [[Vulkan Requirements]]
