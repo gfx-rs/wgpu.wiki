@@ -40,7 +40,7 @@ That's it!
 Just point your browser at the listed address.
 
 If you want a similar setup for your project, then note that:
-* The crate is run via an alias configured at https://github.com/gfx-rs/wgpu/blob/master/.cargo/config
+* The crate is run via an alias configured at https://github.com/gfx-rs/wgpu/blob/master/.cargo/config.toml
 * The aliased crate is located at https://github.com/gfx-rs/wgpu/tree/master/run-wasm
 * You can copy this crate + alias into the workspace of your own projects to compile your own projects for WebGL in the same way.
 Alternatively most of the logic is at https://github.com/rukai/cargo-run-wasm and you can copy and modify it into your own build system however you desire. 
