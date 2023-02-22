@@ -22,6 +22,4 @@ $  python -m http.server
 
 Then, visit `localhost:8000/` in your browser.
 
-At the moment, this seems to fail due to [#3245](https://github.com/gfx-rs/wgpu/issues/3245).
-
 If you get other, more interesting examples working with Emscripten, please update this page!
