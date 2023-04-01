@@ -8,7 +8,7 @@ Dependencies
 ------------
 The project requires
 - The rust compiler ([installation instructions](https://www.rust-lang.org/))
-- Drivers for your graphics card. Note that some platforms have multiple possible driver backends (e.g. Dx12 or Vulkan on Windows).
+- Drivers for your graphics card. Note that some platforms have multiple possible driver backends (e.g. DX12 or Vulkan on Windows).
 - git ([installation instructions](https://git-scm.com/downloads))
 
 Cloning
