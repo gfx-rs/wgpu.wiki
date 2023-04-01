@@ -19,6 +19,7 @@ Runtimes:
 
 Libraries that work with `wgpu`:
 
+- [vent](https://github.com/Snowiiii/Vent-Engine) - A Game-Engine written in Rust with the Goal to be very Fast & User Friendly 
 - [coffee](https://github.com/hecrj/coffee) - a whole 2D engine
 - [rgx](https://github.com/cloudhead/rgx) - a 2D graphics library
 - [imgui-wgpu](https://github.com/Yatekii/imgui-wgpu-rs) - Dear ImGui interfacing
