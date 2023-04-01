@@ -1,7 +1,7 @@
 Working group:
 - [x] anisotropic filtering: [wgpu#690](https://github.com/gfx-rs/wgpu/pull/690)
 - [x] BC textures: [gpuweb#812](https://github.com/gpuweb/gpuweb/pull/812)
-- [ ] Queries [wgpu#721](https://github.com/gfx-rs/wgpu/issues/721)
+- [x] Queries [wgpu#721](https://github.com/gfx-rs/wgpu/issues/721)
 - [ ] Draw indirect count [gpuweb#1354](https://github.com/gpuweb/gpuweb/issues/1354)
 
 Experimental:
