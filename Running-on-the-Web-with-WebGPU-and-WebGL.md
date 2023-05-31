@@ -59,7 +59,7 @@ The same script can be used, just without the last argument:
 
 First install the version of wasm-bindgen-cli that matches the version used by wgpu:
 
-    cargo install -f wasm-bindgen-cli --version 0.2.83
+    cargo install -f wasm-bindgen-cli --version 0.2.86
 
 Then build the example for wasm32-unknown-unknown and run `wasm-bindgen` on the output:
 
