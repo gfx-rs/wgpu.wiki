@@ -28,8 +28,8 @@ You can run the examples using the `--example` flag for `cargo`.
 
 ```bash
 # Show a list of all examples
-cargo run --example
+cargo run --bin
 
 # Run the cube example
-cargo run --example cube
+cargo run --bin cube
 ```
