@@ -26,6 +26,7 @@ A full guide that explains how to launch from Xcode is available in [Debugging w
 If the validation is clean, and you are getting incorrect rendering or computing, it's time to dive into GPU debugging. Many tools exist today:
   - RenderDoc can be used on Windows and Linux to capture Vulkan, D3D, and OpenGL.
     - If RenderDoc is used with a compute shader without any normal rendering components, `device.start_output()` must be called before enqueuing work for RenderDoc to pick up the pipeline.
+    - Vulkan initialization may fail in RenderDoc under wayland (see [issue 3889](https://github.com/gfx-rs/wgpu/issues/3889)). To work around it, force winit to use x11 by setting the `WINIT_UNIX_BACKEND` environment variable to "x11".
   - PIX can be used on Windows to capture D3D12
   - XCode has powerful Metal GPU capture support with full shader debugging.
 
