@@ -79,6 +79,7 @@ Applications using `wgpu`:
 - https://github.com/MultisampledNight/tic-tac-gpu (tic-tac-toe)
 - https://github.com/Blatko1/wgpu_snake (snake)
 - https://github.com/lapce/lapce (Lightning-fast and Powerful Code Editor)
+- https://github.com/cryscan/web-rwkv (An Implementation of the RWKV language model)
 
 Commercial applications:
 - https://www.rerun.io/ (Visualization infrastructure for computer vision and robotics)
