@@ -36,7 +36,7 @@ impl MiddlewareRenderer {
     fn prepare(&mut self, ..);
 
     // Render using internal data and user provided renderpass
-    fn render<'rpass>(&'rpass mut self, &mut RenderPass<'rpass>);
+    fn render<'rpass>(&'rpass self, &mut RenderPass<'rpass>);
 }
 ```
 
