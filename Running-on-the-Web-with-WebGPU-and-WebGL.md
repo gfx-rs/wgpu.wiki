@@ -21,12 +21,12 @@ $
 
 wgpu examples can be run in a browser via wasm with a single command which aliases to a rust crate:
 
-    cargo run-wasm --example [example] --features webgl
+    cargo xtask run-wasm --bin [example] --features webgl
 
 For instance, to run the `cube` example:
 
 ```shell
-user@machine wgpu$ cargo run-wasm --example cube --features webgl
+user@machine wgpu$ cargo xtask run-wasm --bin cube --features webgl
     Finished release [optimized] target(s) in 0.03s
      Running `target/release/run-wasm --example cube --features webgl`
    Compiling wgpu v0.13.2 (/home/user/Projects/Crates/wgpu/wgpu)
@@ -59,7 +59,7 @@ The same script can be used, just without the last argument:
 
 First install the version of wasm-bindgen-cli that matches the version used by wgpu:
 
-    cargo install -f wasm-bindgen-cli --version 0.2.86
+    cargo install -f wasm-bindgen-cli --version 0.2.87
 
 Then build the example for wasm32-unknown-unknown and run `wasm-bindgen` on the output:
 
