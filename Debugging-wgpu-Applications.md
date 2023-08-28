@@ -14,7 +14,9 @@ On Khronos APIs we redirect all the validation output to the console. You will s
 
 ### D3D
 
-See https://github.com/gfx-rs/gfx/wiki/Debugging-D3D
+#### COM
+
+The refcount of a COM object is 9 32 bit words behind the pointer's destination and is 4 bytes. As such, subtract 36 from the pointer's address to get a pointer to that object's refcount. This allows you to use data breakpoints to see all changes to the object's refcount, useful for detecting leaks and other such things.
 
 ### Metal
 You can either set `METAL_DEVICE_WRAPPER_TYPE=1` in the environment, or launch from XCode, where validation options are configurable in project menus (and enabled by default). To launch from XCode, you can create a project of "External Build System" type, picking `cargo` or any other command as the build system. Then you'd need to edit the target configuration and select the executable.
