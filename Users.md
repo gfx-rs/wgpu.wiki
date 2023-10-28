@@ -47,6 +47,7 @@ Libraries that have support for `wgpu`:
 - [nokhwa](https://github.com/l1npengtul/nokhwa) - webcam capture
 
 Applications using `wgpu`:
+- https://github.com/raphamorim/rio (A hardware-accelerated GPU terminal emulator)
 - https://github.com/dskart/rustcraft (A simple Minecraft like engine)
 - https://github.com/kvark/vange-rs (A Vangers game clone)
 - https://github.com/timokoesters/nbodysim (Physics N-body simulation)
