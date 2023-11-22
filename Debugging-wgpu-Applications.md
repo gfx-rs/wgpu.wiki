@@ -23,6 +23,23 @@ You can either set `METAL_DEVICE_WRAPPER_TYPE=1` in the environment, or launch f
 
 A full guide that explains how to launch from Xcode is available in [Debugging with Xcode](https://github.com/gfx-rs/wgpu/wiki/Debugging-with-Xcode).
 
+#### Mac Leaks
+
+To look for leaks using "instruments", you need to add a special thing to your executable signature. Write the following to `entitle.xml`:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "https://www.apple.com/DTDs/PropertyList-1.0.dtd"\>
+<plist version="1.0">
+    <dict>
+        <key>com.apple.security.get-task-allow</key>
+        <true/>
+    </dict>
+</plist>
+```
+
+Then run `codesign -s - -v -f --entitlements=entitle.xml /path/to/my/app`
+
 ## GPU Debugging
 
 If the validation is clean, and you are getting incorrect rendering or computing, it's time to dive into GPU debugging. Many tools exist today:
