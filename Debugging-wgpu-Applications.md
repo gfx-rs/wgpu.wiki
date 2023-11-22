@@ -40,6 +40,8 @@ To look for leaks using "instruments", you need to add a special thing to your e
 
 Then run `codesign -s - -v -f --entitlements=entitle.xml /path/to/my/app`
 
+[Source](https://stackoverflow.com/questions/74262518/why-required-kernel-recording-resources-are-in-use-by-another-document-error-i)
+
 ## GPU Debugging
 
 If the validation is clean, and you are getting incorrect rendering or computing, it's time to dive into GPU debugging. Many tools exist today:
