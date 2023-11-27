@@ -53,6 +53,10 @@ If the validation is clean, and you are getting incorrect rendering or computing
 
 In order to run your application from XCode, you can create an empty project, select your executable binary, and provide the command line parameters in the project settings.
 
+### Capturing WebGPU in Chrome on PIX
+
+https://gist.github.com/Popov72/41f71cbf8d55f2cb8cae93f439eee347
+
 ## CPU Debugging
 
 As `wgpu` is a Rust project, all the regular methods of debugging would work. It's convenient to launch an application from XCode (e.g. as an "External build system" type project), or Visual Studio (just go to "Open Project" and select the executable, adjust the path and parameters).
