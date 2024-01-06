@@ -22,7 +22,7 @@ impl MiddlewareRenderer {
     fn prepare(&self, ..) -> PerFrameData; 
 
     // Render using data in PerFrameData and user provided renderpass
-    fn render<'rpass>(&'rpass self, &mut RenderPass<'pass>, &'rpass PerFrameData); 
+    fn render<'rpass>(&'rpass self, &mut RenderPass<'rpass>, &'rpass PerFrameData); 
 }
 ```
 
