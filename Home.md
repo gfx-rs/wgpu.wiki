@@ -22,6 +22,7 @@ Table of Contents:
 - Internals:
   - [[Architecture]]
   - [[Extensions]]
+  - [[Reporting Driver Bugs]]
   - [[Known Driver Issues]]
 - [List of Applications and Libraries](Users)
 - [User Feedback](Feedback)
