@@ -5,6 +5,7 @@ Proprietary:
 - AMD (Windows - GL/VK): https://community.amd.com/t5/opengl-vulkan/bd-p/opengl-and-vulkan-discussions (unknown)
 - Intel (Windows): https://github.com/IGCIT/Intel-GPU-Community-Issue-Tracker-IGCIT (unknown)
 - Qualcomm: https://developer.qualcomm.com/forums/software/adreno-gpu-sdk (success)
+- WARP: Ping @soldieroflight on [DX12 Discord](https://discord.gg/directx)
 
 Open Source:
 - Mesa: https://gitlab.freedesktop.org/mesa/mesa
