@@ -1,4 +1,4 @@
-Welcome to the official Wiki for [Wgpu](https://github.com/gfx-rs/wgpu).
+Welcome to the official wiki for [wgpu](https://github.com/gfx-rs/wgpu).
 
 Table of Contents:
 - Getting Started
