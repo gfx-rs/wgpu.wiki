@@ -8,8 +8,9 @@ Proprietary:
 - WARP: Ping @soldieroflight in #dx12-developers on [DX12 Discord](https://discord.gg/directx)
 
 Open Source:
+- AMDVLK (Linux): [github](https://github.com/GPUOpen-Drivers/AMDVLK)
 - Mesa: [gitlab](https://gitlab.freedesktop.org/mesa/mesa)
-  - AMD (Linux) AMDVLK, RadV
+  - AMD (Linux) RADV
   - Intel (Linux)
   - Raspberry Pi
   - llvmpipe
