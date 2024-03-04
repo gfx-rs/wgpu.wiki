@@ -24,12 +24,12 @@ cd wgpu
 Running the examples
 --------------------
 
-You can run the examples using the `--example` flag for `cargo`.
+You can run the examples using the `wgpu-examples` binary.
 
 ```bash
 # Show a list of all examples
-cargo run --bin
+cargo run --bin wgpu-examples
 
 # Run the cube example
-cargo run --bin cube
+cargo run --bin wgpu-examples cube
 ```
