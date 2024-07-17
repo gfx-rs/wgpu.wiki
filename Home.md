@@ -14,6 +14,7 @@ Table of Contents:
 - [Debugging Applications](Debugging-wgpu-Applications)
   - [XCode](Debugging-with-Xcode)
   - [WebGPU sites](WebGPU-websites-for-Gecko-testing)
+  - [[Debugging performance issues]]
 - Best Practices:
   - [[Frequently Asked Questions]]
   - [[Do's and Dont's]]
