@@ -19,7 +19,7 @@ Device & Queue
   * All gpu work submission
 
 _Typically_ created once on startup, one each.
-Created with set of Features & Limits,enforced independently of actual capabilities (E.g. texture size/formats, number of bound resources, native extensions, …)
+Created with set of Features & Limits, enforced independently of actual capabilities (E.g. texture size/formats, number of bound resources, native extensions, …)
 
 Relationship of `RenderPipeline`s & Resources Binding
 ------------------------------------------------------
