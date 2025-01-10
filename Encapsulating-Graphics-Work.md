@@ -24,11 +24,13 @@ impl MiddlewareRenderer {
 }
 ```
 
+The goal of this API is to use as few render passes and submissions as possible.
+
+* On GPUs that use _tiled rendering_, there is significant cost to ending a render pass. Therefore, the middleware should accept an existing render pass (presuming it is rendering to a surface/texture provided by the user).
+
+* `Queue::submit()` is expensive for wgpu to execute. Therefore, if the middleware generates a `CommandBuffer` when preparing, it should hand that buffer back to the caller to become part of a larger submission, instead of submitting it alone.
+
 ## Functions
-
-The goal of this API is to use as few render passes as possible. Reducing render passes is a very important for lower end and mobile hardware. These GPUs use a method called "tiled rendering" where there is significant cost to ending a render pass.
-
-Middleware should not call `queue.submit()` unless _absolutely_ necessary. It is an extremely expensive function and should only be called once per frame. If the middleware generates a `CommandBuffer`, hand that buffer back to the user to submit themselves.
 
 ### New
 ```rust
@@ -51,7 +53,7 @@ fn render(&self, &mut RenderPass<'_>);
 
 This is where the magic happens! Using the resources created during `new()` and `prepare()`, render everything using the provided render pass.
 
-The split between `prepare()` and `render()` is not critical but improves flexibility. By not borrowing the middleware object exclusively (`&mut`) during `render()`, the user has more options for organizing their code; for example, they might want to perform command encoding, including the middleware’s `render()`, in parallel into multiple command buffers, and this may be easier if the middleware (and therefore whatever owns it) does not have to be exclusively borrowed.
+The split between `prepare()` and `render()` is not critical but improves flexibility. By avoiding borrowing the middleware object exclusively (`&mut`) during `render()`, the user has more options for organizing their code; for example, they might want to perform command encoding, including the middleware’s `render()`, in parallel into multiple command buffers, and this may be easier if the middleware (and therefore whatever owns it) does not have to be exclusively borrowed. It also means that the order of calls to `prepare()` of different middleware can be independent of the order of drawing.
 
 ## Multiple Render Targets
 
