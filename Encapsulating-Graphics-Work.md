@@ -8,50 +8,50 @@ Middleware is a piece of software that fits unobtrusively into an existing appli
 
 ## API Design
 
-This does not have to be the extent of the api, you may have more (or different) arguments or more functions, but this is the gist of the core of the interactions with wgpu.
-
-### External Render Data
+This does not have to be the extent of the API; you may have more (or different) arguments or more functions, but this is the gist of the interactions with wgpu.
 
 ```rust
 impl MiddlewareRenderer {
-    fn new(&Device, &TextureFormat, ..) -> Self;
+    /// Create all unchanging resources here.
+    pub fn new(&Device, &TextureFormat, ..) -> Self;
 
-    // Prepare for rendering, create all resources used during render
-    fn prepare(&mut self, ..); 
+    /// Prepare for rendering this frame; create all resources that will be
+    /// used during the next render that do not already exist.
+    pub fn prepare(&mut self, ..); 
 
-    // Render using user provided renderpass
-    fn render(&self, &mut RenderPass<'_>); 
+    /// Render using caller provided render pass.
+    pub fn render(&self, &mut RenderPass<'_>); 
 }
 ```
 
 ## Functions
 
-The goal of this api is to use a fewest possible render passes as possible. Reducing render passes is a very important for lower end hardware. These GPUs use a method called "tiled rendering" where there is significant cost to ending a render pass.
+The goal of this API is to use as few render passes as possible. Reducing render passes is a very important for lower end and mobile hardware. These GPUs use a method called "tiled rendering" where there is significant cost to ending a render pass.
 
-Middleware should not call `queue.submit` unless _absolutely_ necessary. It is an extremely expensive function and should only be called once per frame. If the middleware generates a CommandBuffer, hand that buffer back to the user to submit themselves.
+Middleware should not call `queue.submit()` unless _absolutely_ necessary. It is an extremely expensive function and should only be called once per frame. If the middleware generates a `CommandBuffer`, hand that buffer back to the user to submit themselves.
 
 ### New
 ```rust
 fn new(&Device, &TextureFormat, ..) -> Self;
 ```
 
-This is where you create your renderer and set up all the static resources. Things like pipelines, buffers, or textures should be created and uploaded here. Favor accepting a `TextureFormat`, `width`, and `height` over a `SwapchainDescriptor`, as the user may not be rendering to the swapchain image.
+This is where you create your renderer and set up all the static resources. Things like pipelines, buffers, or textures should be created and uploaded here. When the middleware needs to know the parameters of what it is rendering to, favor accepting a `TextureFormat`, `width`, and `height` over a `SurfaceConfiguration`, as the user may not be rendering to the surface but to another texture.
 
 ### Prepare
 ```rust
 fn prepare(&mut self, ..);
 ```
 
-The split between prepare and render is extremely important. Because render passes need all data they use to last as long as they do, all resources that are going to be used in the render pass need to be created ahead of time. By having a prepare function that gets everything ready ahead of time, the data  will live the right amount of time. This also allows the user to control where exactly they want your middleware to do its work.
-
-Ideally there should be a minimal amount of resources created per frame, but that is often hard to avoid. 
+Ideally there should be a minimal amount of resources created per frame, but that is often hard to avoid. `prepare()` should create those resources and do any other computations required to be ready to render.
 
 ### Render
 ```rust
 fn render(&self, &mut RenderPass<'_>);
 ```
 
-This is where the magic happens! Using the render data created during `prepare`, render everything using the provided render pass.
+This is where the magic happens! Using the resources created during `new()` and `prepare()`, render everything using the provided render pass.
+
+The split between `prepare()` and `render()` is not critical but improves flexibility. By not borrowing the middleware object exclusively (`&mut`) during `render()`, the user has more options for organizing their code; for example, they might want to perform command encoding, including the middleware’s `render()`, in parallel into multiple command buffers, and this may be easier if the middleware (and therefore whatever owns it) does not have to be exclusively borrowed.
 
 ## Multiple Render Targets
 
