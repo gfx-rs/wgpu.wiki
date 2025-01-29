@@ -57,6 +57,10 @@ In order to run your application from XCode, you can create an empty project, se
 
 https://gist.github.com/Popov72/41f71cbf8d55f2cb8cae93f439eee347
 
+### Capturing WebGPU in Chrome on Xcode
+
+https://ced.quest/chromium-metal-debugger.html
+
 ## CPU Debugging
 
 As `wgpu` is a Rust project, all the regular methods of debugging would work. It's convenient to launch an application from XCode (e.g. as an "External build system" type project), or Visual Studio (just go to "Open Project" and select the executable, adjust the path and parameters).
