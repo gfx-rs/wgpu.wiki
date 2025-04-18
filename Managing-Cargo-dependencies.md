@@ -23,7 +23,7 @@ In addition to the above, Firefox has unusual sensitivities to updates because o
 
 1. Does the same code work between the two dependency's versions without needing to be changed (viz., are they "source-compatible")?
 
-    <sup>NOTE: This is somewhat different from [SemVer compatibility][semver-summary], because it deals with code already written, rather than SemVer's of _all code that can possibly be written_ against a dependency.</sup>
+    <sup>NOTE: This is somewhat different from [SemVer compatibility][semver-summary], because it deals with code already written, rather than SemVer's dealing with _code that can might be written_ against a dependency.</sup>
 
 1. Does the dependency already have an audit in Mozilla's [`supply-chain/audits.toml`](https://searchfox.org/mozilla-central/source/supply-chain/audits.toml) or in the other audit databases it `import`s in [`supply-chain/config.toml`](https://searchfox.org/mozilla-central/source/supply-chain/config.toml)?
 
