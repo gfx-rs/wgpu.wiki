@@ -19,7 +19,7 @@ In addition to the above, Firefox has unusual sensitivities to updates because o
 
 1. If the dependency had to be audited for [`safe-to-deploy`], would it take less than an hour to review?
 
-    <sup>One can use <https://diff.rs/> to quickly gauge the answer to this question for upgrades.</sup>
+    <sup>One can use <https://diff.rs/> to quickly gauge the answer to this question for upgrades. Example: [`serde` 1.0.218 → 1.0.219](https://diff.rs/serde/1.0.218/1.0.219/src%2Flib.rs)</sup>
 
 1. Does the same code work between the two dependency's versions without needing to be changed (viz., are they "source-compatible")?
 
@@ -35,7 +35,7 @@ In addition to the above, Firefox has unusual sensitivities to updates because o
 > [Searchfox](https://searchfox.org) can be used to answer question (3) and other simple questions with just a web browser. For example:
 >
 > - “Does Firefox use the `itertools` crate?” can be answered by a case-sensitive search scoped to files with the `rs` extension: https://searchfox.org/mozilla-central/search?q=itertools&path=*.rs&case=true&regexp=false
-> - "Is an upgrade of `serde` already audited?" can be searched for 
+> - "Is `serde` 1.0.143 already audited?" can be answered by examining `supply-chain/audits.toml`([permalink](https://searchfox.org/mozilla-central/rev/f3c8c63a097b61bb1f01e13629b9514e09395947/supply-chain/audits.toml#4730-4733)).
 
 > [!TIP]
 > For more complicated questions like, “What features does Mozilla use in `hashbrown` crate?” the best known way to satisfy the question is using Cargo's CLI, i.e., `cargo tree` or `cargo metadata`, in tandem with editing Cargo manifests directly. A Git mirror of Firefox's source code can be found at [`mozilla/gecko-dev`](https://github.com/mozilla/gecko-dev).
