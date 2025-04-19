@@ -43,8 +43,9 @@ In addition to the above, Firefox has unusual sensitivities to updates because o
 > A full checkout of `gecko-dev` fills multiple gigabytes, and is not recommended to make one locally unless you plan on doing work directly on Firefox. However, we can optimize to somewhat less than 1 GiB of storage, and speed up the checkout process by using `git sparse-checkout`:
 >
 > ```sh
-> git clone --sparse-checkout --depth=1 'https://github.com/mozilla/gecko-dev.git'
+> git clone --sparse --depth=1 'https://github.com/mozilla/gecko-dev.git'
 > cd gecko-dev
+> git sparse-checkout set --no-cone
 > git sparse-checkout add \
 >   '**/Cargo.toml' \
 >   '**/lib.rs' \
@@ -53,12 +54,12 @@ In addition to the above, Firefox has unusual sensitivities to updates because o
 >   ;
 > ```
 > 
-> From here, you can invoke Cargo with the `--frozen` flag, i.e:
+> From here, you can invoke Cargo with the `--locked` flag, i.e:
 >
 > ```sh
-> cargo --frozen tree -i itertools
+> cargo --locked tree -i itertools
 > ```
 >
 > ```sh
-> cargo --frozen metadata --format-version=1
+> cargo --locked metadata --format-version=1
 > ```
