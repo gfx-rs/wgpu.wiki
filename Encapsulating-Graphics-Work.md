@@ -57,7 +57,7 @@ The split between `prepare()` and `render()` is not critical but improves flexib
 
 ## Multiple Render Targets
 
-If your piece of middleware has to render to multiple targets, it is pretty unavoidable to have multiple render targets. As much as is possible, this pattern should be used as a guideline for the design of your api, but it doesn't work for every possible piece of middleware out there.
+If your piece of middleware has to render to multiple targets, it is pretty unavoidable to have multiple render passes. As much as is possible, this pattern should be used as a guideline for the design of your api, but it doesn't work for every possible piece of middleware out there.
 
 ## Sharing Common GPU Data
 
