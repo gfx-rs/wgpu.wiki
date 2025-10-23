@@ -568,20 +568,20 @@
       "index": "aD",
       "roundness": null,
       "seed": 1198376272,
-      "version": 436,
-      "versionNonce": 1311488944,
+      "version": 453,
+      "versionNonce": 1105794896,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1761262979800,
+      "updated": 1761263723835,
       "link": null,
       "locked": false,
-      "text": "Naga front ends:\nparse WGSL, SPIR-V, or GLSL to IR Module\nComplete validation for WGSL",
+      "text": "Naga front ends:\nparse WGSL, SPIR-V, or GLSL to IR Module\nbullet-proof validation",
       "fontSize": 20,
       "fontFamily": 5,
       "textAlign": "center",
       "verticalAlign": "middle",
       "containerId": "5fw7aivimOm_Y0eNBBFCs",
-      "originalText": "Naga front ends:\nparse WGSL, SPIR-V, or GLSL to IR Module\nComplete validation for WGSL",
+      "originalText": "Naga front ends:\nparse WGSL, SPIR-V, or GLSL to IR Module\nbullet-proof validation",
       "autoResize": true,
       "lineHeight": 1.25
     },
@@ -590,8 +590,8 @@
       "type": "rectangle",
       "x": 727.1875,
       "y": 515.484375,
-      "width": 362.99999999999994,
-      "height": 115.50000000000003,
+      "width": 511.00000000000006,
+      "height": 107.50000000000004,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -607,8 +607,8 @@
         "type": 3
       },
       "seed": 868560304,
-      "version": 752,
-      "versionNonce": 1426610512,
+      "version": 856,
+      "versionNonce": 507786160,
       "isDeleted": false,
       "boundElements": [
         {
@@ -620,16 +620,16 @@
           "type": "arrow"
         }
       ],
-      "updated": 1761263081287,
+      "updated": 1761263744496,
       "link": null,
       "locked": false
     },
     {
       "id": "jHNe21eMlLGqsOmVWocpV",
       "type": "text",
-      "x": 740.0874938964844,
-      "y": 535.734375,
-      "width": 337.20001220703125,
+      "x": 734.7375030517578,
+      "y": 531.734375,
+      "width": 495.8999938964844,
       "height": 75,
       "angle": 0,
       "strokeColor": "#1e1e1e",
@@ -644,20 +644,20 @@
       "index": "aF",
       "roundness": null,
       "seed": 942929840,
-      "version": 814,
-      "versionNonce": 189837136,
+      "version": 983,
+      "versionNonce": 2106398128,
       "isDeleted": false,
       "boundElements": [],
-      "updated": 1761263081287,
+      "updated": 1761263761525,
       "link": null,
       "locked": false,
-      "text": "Naga back ends:\ngenerate SPIR-V, HLSL, MSL, GLSL\nfrom IR Module",
+      "text": "Naga back ends:\ngenerate SPIR-V, HLSL, MSL, GLSL from IR Module\ncan inject run-time validation",
       "fontSize": 20,
       "fontFamily": 5,
       "textAlign": "center",
       "verticalAlign": "middle",
       "containerId": "BpumVh8D-EaEg_Q_CSATV",
-      "originalText": "Naga back ends:\ngenerate SPIR-V, HLSL, MSL, GLSL from IR Module",
+      "originalText": "Naga back ends:\ngenerate SPIR-V, HLSL, MSL, GLSL from IR Module\ncan inject run-time validation",
       "autoResize": true,
       "lineHeight": 1.25
     },
@@ -722,10 +722,10 @@
     {
       "id": "ZDQ74d9lauVZFTgku5F04",
       "type": "arrow",
-      "x": 974.7194240837982,
-      "y": 635.234375,
-      "width": 76.8391131974522,
-      "height": 82.04235032134864,
+      "x": 1044.780494368418,
+      "y": 627.234375,
+      "width": 146.90018348207195,
+      "height": 90.04235032134864,
       "angle": 0,
       "strokeColor": "#1e1e1e",
       "backgroundColor": "transparent",
@@ -741,11 +741,11 @@
         "type": 2
       },
       "seed": 1405992368,
-      "version": 369,
-      "versionNonce": 1019577776,
+      "version": 484,
+      "versionNonce": 1194264496,
       "isDeleted": false,
       "boundElements": null,
-      "updated": 1761263229449,
+      "updated": 1761263744497,
       "link": null,
       "locked": false,
       "points": [
@@ -754,12 +754,12 @@
           0
         ],
         [
-          -11.03192408379823,
-          66
+          -81.09299436841798,
+          74
         ],
         [
-          -76.8391131974522,
-          82.04235032134864
+          -146.90018348207195,
+          90.04235032134864
         ]
       ],
       "lastCommittedPoint": null,
