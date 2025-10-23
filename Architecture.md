@@ -17,15 +17,6 @@ Relationship to other projects
 ![Big picture](https://raw.githubusercontent.com/gfx-rs/wgpu/master/etc/big-picture.png)
 <!-- Edit: https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fgfx-rs%2Fwgpu%2Fmaster%2Fetc%2Fbig-picture.xml -->
 
-### Consumers of wgpu
-
-* Firefox (and Servo)
-  Implement JS API for using WebGPU in the browser
-* [wgpu-native](https://github.com/gfx-rs/wgpu-native)
-  allows use of WebGPU through the native c api
-* [Deno](https://deno.land/)
-  Implements JS API for using WebGPU on a server
-
 ### Major dependencies
 
 * [Naga](https://github.com/gfx-rs/wgpu/blob/trunk/naga/README.md)
