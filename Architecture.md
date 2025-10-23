@@ -23,7 +23,7 @@ Relationship to other projects
 
 ### Major dependencies
 
-* [Naga](https://github.com/gfx-rs/naga/)
+* [Naga](https://github.com/gfx-rs/wgpu/blob/trunk/naga/README.md)
   Shader translation and validation.
 
 Concepts
