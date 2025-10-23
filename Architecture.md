@@ -11,16 +11,7 @@ implementations used in production.
 [Dawn]: https://dawn.googlesource.com/dawn
 [webkit]: https://github.com/WebKit/WebKit/tree/a2df44f5ef25fc2fe710edac043aea97bf10c53f/Source/WebCore/Modules/WebGPU
 
-Relationship to other projects
------------------------------------
-
-![Big picture](https://raw.githubusercontent.com/gfx-rs/wgpu/master/docs/big-picture.png)
-<!-- Edit: https://app.diagrams.net/#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fgfx-rs%2Fwgpu%2Fmaster%2Fetc%2Fbig-picture.xml -->
-
-### Major dependencies
-
-* [Naga](https://github.com/gfx-rs/wgpu/blob/trunk/naga/README.md)
-  Shader translation and validation.
+![Big picture](img/architecture.svg)
 
 Concepts
 -----------------------------------
