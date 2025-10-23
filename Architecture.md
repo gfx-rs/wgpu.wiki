@@ -1,10 +1,15 @@
 Architecture
 ===================================
 
-A brief overview of wgpu for (to be) contributors and curious minds.
+This page gives an overview of wgpu's architecture.
 
-Does **not** explain how WebGPU works, just how it is implemented in wgpu!
-For WebGPU API refer to the [official specification](https://gpuweb.github.io/gpuweb/).
+Note that wgpu represents only one possible way to implement the [WebGPU API];
+Google's [Dawn] and [WebKit's WebGPU module][webkit] are other WebGPU
+implementations used in production.
+
+[WebGPU API]: https://www.w3.org/TR/webgpu/
+[Dawn]: https://dawn.googlesource.com/dawn
+[webkit]: https://github.com/WebKit/WebKit/tree/a2df44f5ef25fc2fe710edac043aea97bf10c53f/Source/WebCore/Modules/WebGPU
 
 Relationship to other projects
 -----------------------------------
