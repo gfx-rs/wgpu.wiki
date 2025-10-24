@@ -9,14 +9,14 @@ Working through this diagram from the bottom up:
 
 -   Each operating system provides its own API (or APIs) for getting at the GPU:
 
-    - On Windows, Direct3D is the primary GPU programming API, but Vulkan and
-      OpenGL are often also available.
+    - On Windows, [Direct3D] is the primary GPU programming API, but [Vulkan] and
+      [OpenGL] are often also available.
 
-    - On macOS, Metal is the official GPU programming API, although OpenGL is
-      still around for legacy programs, and the MoltenVK open source project
+    - On macOS, [Metal] is the official GPU programming API, although OpenGL is
+      still around for legacy programs, and the [MoltenVK] open source project
       implements the Vulkan API on top of Metal.
 
-    - On Linux, the Mesa library supports Vulkan and OpenGL.
+    - On Linux, the [Mesa] library supports Vulkan and OpenGL.
 
     If you want to write an application that runs on all three of these
     platforms, you have a few options:
@@ -33,7 +33,7 @@ Working through this diagram from the bottom up:
 
     - Or, you could just use wgpu!
 
--   The `wgpu_hal` crate implements a portable Rust API that can use any of the
+-   The [`wgpu_hal`] crate implements a portable Rust API that can use any of the
     platform-specific APIs mentioned above as a backend: a program that uses
     `wgpu_hal` correctly should behave consistently regardless of what platform
     you're running on.
@@ -44,7 +44,7 @@ Working through this diagram from the bottom up:
     well-documented. And `wgpu_hal` performs almost no validation beyond the
     minimum necessary to ensure portability.
 
--   The `wgpu_core` crate builds on `wgpu_hal` to provide a API with a similar
+-   The [`wgpu_core`] crate builds on `wgpu_hal` to provide a API with a similar
     flavor, preserving its portability, and adding full bullet-proof validation.
     By "bullet-proof", we mean that `wgpu_core` is intended to be driven by
     untrusted code, like web content using the WebGPU API. `wgpu_core` only
@@ -61,9 +61,21 @@ Working through this diagram from the bottom up:
     dependency for crates like `wgpu_native` and applications like Deno and
     Firefox that have their own binding systems.
 
--   The `wgpu` crate provides an idiomatic Rust API on top of `wgpu_core`,
+-   The [`wgpu`] crate provides an idiomatic Rust API on top of `wgpu_core`,
     inheriting its validation and portability. This is what most users in the
     Rust ecosystem will want.
+
+[Direct3D]: https://learn.microsoft.com/en-us/windows/win32/direct3d
+[Vulkan]: https://www.vulkan.org/
+[Metal]: https://developer.apple.com/metal/
+[OpenGL]: https://www.opengl.org/
+[MoltenVK]: https://github.com/KhronosGroup/MoltenVK
+[Mesa]: https://mesa3d.org/
+[Firefox]: https://www.firefox.com/
+[Deno]: https://deno.land/
+[`wgpu_hal`]: https://github.com/gfx-rs/wgpu/blob/trunk/wgpu-hal/README.md
+[`wgpu_core`]: https://github.com/gfx-rs/wgpu/blob/trunk/wgpu-core/Cargo.toml
+[`wgpu`]: https://github.com/gfx-rs/wgpu/blob/trunk/README.md
 
 ## Other WebGPU implementations
 
