@@ -40,7 +40,6 @@ Table of Contents:
   - [About GPUs](General-Information)
 - [Debugging Applications](Debugging-wgpu-Applications)
   - [XCode](Debugging-with-Xcode)
-  - [WebGPU sites](WebGPU-websites-for-Gecko-testing)
   - [[Debugging performance issues]]
 - Best Practices:
   - [[Frequently Asked Questions]]
