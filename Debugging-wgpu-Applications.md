@@ -12,6 +12,8 @@ On Khronos APIs we redirect all the validation output to the console. You will s
   2. you have the validation layers installed (i.e. LunarG SDK)
   2. you capture logging (with something like [env_logger](https://crates.io/crates/env_logger))
 
+To enable the validation layers in non-debug builds, you manually turn on validation in the [`InstanceDescriptor`](https://docs.rs/wgpu/27.0.1/wgpu/struct.InstanceDescriptor.html) with the [`InstanceFlag::VALIDATION`](https://docs.rs/wgpu/27.0.1/wgpu/struct.InstanceFlags.html#associatedconstant.VALIDATION).
+
 ### D3D
 
 #### COM
