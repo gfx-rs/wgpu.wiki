@@ -37,6 +37,7 @@ Table of Contents:
   - [[Integrating wgpu into existing iOS and Android apps]]
   - [[Vulkan Requirements]]
   - [[Enabling validation layers for Vulkan]]
+  - [[Running on ANGLE]]
   - [About GPUs](General-Information)
 - [Debugging Applications](Debugging-wgpu-Applications)
   - [XCode](Debugging-with-Xcode)
