@@ -21,7 +21,7 @@ To enable the validation layers in non-debug builds, you manually turn on valida
 The refcount of a COM object is 9 32 bit words behind the pointer's destination and is 4 bytes. As such, subtract 36 from the pointer's address to get a pointer to that object's refcount. This allows you to use data breakpoints to see all changes to the object's refcount, useful for detecting leaks and other such things.
 
 ### Metal
-You can either set `METAL_DEVICE_WRAPPER_TYPE=1` in the environment, or launch from XCode, where validation options are configurable in project menus (and enabled by default). To launch from XCode, you can create a project of "External Build System" type, picking `cargo` or any other command as the build system. Then you'd need to edit the target configuration and select the executable.
+You can either set `METAL_DEVICE_WRAPPER_TYPE=1` in the environment, or launch from Xcode, where validation options are configurable in project menus (and enabled by default). To launch from Xcode, you can create a project of "External Build System" type, picking `cargo` or any other command as the build system. Then you'd need to edit the target configuration and select the executable.
 
 A full guide that explains how to launch from Xcode is available in [Debugging with Xcode](https://github.com/gfx-rs/wgpu/wiki/Debugging-with-Xcode).
 
@@ -51,9 +51,9 @@ If the validation is clean, and you are getting incorrect rendering or computing
     - If RenderDoc is used with a compute shader without any normal rendering components, `device.start_output()` must be called before enqueuing work for RenderDoc to pick up the pipeline.
     - Vulkan initialization may fail in RenderDoc under wayland (see [issue 3889](https://github.com/gfx-rs/wgpu/issues/3889)). To work around it, force winit to use x11 by setting the `WAYLAND_DISPLAY` environment variable to an empty string for winit versions `0.28.2` and onward, or the `WINIT_UNIX_BACKEND` environment variable to "x11" for winit versions up to `0.29.1`. In doubt, do both.
   - PIX can be used on Windows to capture D3D12
-  - XCode has powerful Metal GPU capture support with full shader debugging.
+  - Xcode has powerful Metal GPU capture support with full shader debugging.
 
-In order to run your application from XCode, you can create an empty project, select your executable binary, and provide the command line parameters in the project settings.
+In order to run your application from Xcode, you can create an empty project, select your executable binary, and provide the command line parameters in the project settings.
 
 ### Capturing WebGPU in Chrome on PIX
 
@@ -65,7 +65,7 @@ https://ced.quest/chromium-metal-debugger.html
 
 ## CPU Debugging
 
-As `wgpu` is a Rust project, all the regular methods of debugging would work. It's convenient to launch an application from XCode (e.g. as an "External build system" type project), or Visual Studio (just go to "Open Project" and select the executable, adjust the path and parameters).
+As `wgpu` is a Rust project, all the regular methods of debugging would work. It's convenient to launch an application from Xcode (e.g. as an "External build system" type project), or Visual Studio (just go to "Open Project" and select the executable, adjust the path and parameters).
 
 When looking at a crash/panic, first step is typically enabling `RUST_BACKTRACE=1` in the environment. This will spew out the stack trace, which helps you to locate the problem.
 
