@@ -3,6 +3,7 @@ An approach of cross compilling the binaries on host then using various tools su
 Below are example configuration and runner scripts that can be used to perform this yourself.
 
 # Android
+
 <details>
 <summary>.cargo/config.toml</summary>
 
@@ -62,3 +63,93 @@ exit $LASTEXITCODE
 </details>
 
 All android binaries link to `libc++_shared.so`. Remember to put a copy alongside the binaries.
+
+# iOS
+Apple does not normally provide shell access and sshd on their operating system, so jailbreaking the system is required.
+
+Only a copy of iOS sysroot is required to cross-compile, so Linux and Windows can also try this.
+
+<details>
+<summary>.cargo/config.toml</summary>
+
+```
+[target.aarch64-apple-ios]
+# Runner script is written in powershell
+runner = ["pwsh", "-File", "<runner location>run-on-ios.ps1"]
+rustflags = [
+    "-C", "linker=clang",
+    "-C", "link-arg=-fuse-ld=lld",
+    "-C", "link-arg=--target=aarch64-apple-ios",
+    "-C", "link-arg=--sysroot=<sysroot location>",
+    "-C", "link-arg=-miphoneos-version-min=<minversion>",
+    "-C", "link-arg=-rpath",
+    "-C", "link-arg=@executable_path/Frameworks",
+    "-Lnative=<sysroot location>/usr/lib",
+    "-Lframework=<sysroot location>/System/Library/Frameworks",
+]
+```
+
+</details>
+
+<details>
+<summary>run-on-ios.ps1</summary>
+
+```
+param(
+    [string]$BinaryPath
+)
+
+$SshTarget = "<target user>@<target host>"
+$BinaryName = Split-Path -Leaf $BinaryPath
+# Select one of the following paths depending on rootless or rootful jailbreak
+$RemoteDir  = "/var/jb/var/mobile/runner"
+#$RemoteDir  = "/var/root/runner"
+$RemotePath = "$RemoteDir/$BinaryName"
+
+$EscapedArgs = $args | ForEach-Object {
+    if ($_ -match " ") {
+        "`"$_`""
+    } else {
+        $_
+    }
+}
+
+$LinuxArgs = $EscapedArgs -join " "
+$DeviceCmd = "./$BinaryName $LinuxArgs"
+
+ssh $SshTarget "test -f $RemotePath"
+
+if ($LASTEXITCODE -ne 0) {
+    scp -q "$BinaryPath" "$SshTarget`:$RemotePath"
+    $DeviceCmd = "chmod 755 $BinaryName && ldid -Sent.xml $BinaryName && $DeviceCmd"
+}
+
+ssh $SshTarget "cd $RemoteDir && $DeviceCmd"
+exit $LASTEXITCODE
+```
+
+</details>
+
+Due to iOS security measures, a binary needs to contain entitlements to run and access IOKit, so it is required to have ldid tool installed on your target device to set the entitlements with `ent.xml`, it should be placed in your runner directory.
+
+<details>
+<summary>ent.xml</summary>
+
+```
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>platform-application</key>
+    <true/>
+    <key>com.apple.private.security.container-required</key>
+    <false/>
+    <key>com.apple.security.iokit-user-client-class</key>
+    <array>
+        <string>AGXDeviceUserClient</string>
+        <string>IOSurfaceRootUserClient</string>
+    </array>
+</dict>
+</plist>
+```
+
+</details>
