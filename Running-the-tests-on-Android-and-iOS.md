@@ -92,6 +92,7 @@ rustflags = [
 </details>
 
 If you're on a platform other than macOS, set an environnment variable of `SDKROOT` to your sysroot location.
+
 This avoids `cc-rs` trying to run `xcrun`.
 
 <details>
