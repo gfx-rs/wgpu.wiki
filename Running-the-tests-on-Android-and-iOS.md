@@ -134,7 +134,7 @@ exit $LASTEXITCODE
 
 </details>
 
-Due to iOS security measures, a binary needs to contain specific entitlements to run and access IOKit, so it is required to have ldid tool installed on your target device to set the entitlements with `ent.xml`, it should be placed in your runner directory.
+Due to iOS security measures, a binary needs to contain specific entitlements to run without a container and access IOKit, so it is required to have ldid tool installed on your target device to set the entitlements with `ent.xml`, it should be placed in your runner directory.
 
 <details>
 <summary>ent.xml</summary>
