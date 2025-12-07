@@ -149,8 +149,9 @@ Due to iOS security measures, a binary needs to contain specific entitlements to
     <false/>
     <key>com.apple.security.iokit-user-client-class</key>
     <array>
-        <string>AGXDeviceUserClient</string>
+        <string>AGXCommandQueue</string>
         <string>AGXDevice</string>
+        <string>AGXDeviceUserClient</string>
         <string>AGXSharedUserClient</string>
         <string>IOSurfaceRootUserClient</string>
     </array>
