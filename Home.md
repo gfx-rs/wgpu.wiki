@@ -52,5 +52,6 @@ Table of Contents:
   - [[Extensions]]
   - [[Reporting Driver Bugs]]
   - [[Known Driver Issues]]
+  - [[Running the tests on Android and iOS]]
 - [List of Applications and Libraries](Users)
 - [User Feedback](Feedback)
