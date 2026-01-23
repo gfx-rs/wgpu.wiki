@@ -1,5 +1,5 @@
 External resources
-=======================
+======================
 
 * wgpu examples, see [[Running the examples]]
 * extensive wgpu tutorial https://sotrh.github.io/learn-wgpu/
