@@ -10,7 +10,7 @@ Runtimes:
 
 - [iced](https://github.com/hecrj/iced) - a cross-platform GUI library
 - [terra](https://github.com/fintelia/terra) - large scale terrain renderer
-- [wgpu_glyph](https://github.com/hecrj/wgpu_glyph) - for your text-y rendering needs
+- [glyphon](https://github.com/grovesNL/glyphon) - for your text-y rendering needs
 - [wgpu-pbr](https://github.com/tedsta/wgpu-pbr) - realtime PBR renderer for games
 - [ReUI](https://github.com/lain-dono/reui) - Renderer for User Interface
 - [emu](https://github.com/calebwin/emu) - a GPGPU compute library
