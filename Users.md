@@ -88,6 +88,7 @@ Commercial applications:
 - https://www.dims.co/
 - ~~https://www.dungeonfog.com/~~
 - https://cryptowat.ch/apps/desktop
+- https://littledungeons.github.io/viro/ (VIRO, a 3D swarm game that runs in the browser on WebGPU, first city free)
 
 Other interesting projects:
 - https://www.mattkeeter.com/projects/rayray/ (ray-tracer with wgpu-native on Zig)
